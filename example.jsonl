@@ -1,0 +1,3 @@
+{"system": "Hand example", "condition": "ordinary", "repeat": "1", "id": "P3406", "reply": "Pay $900.", "code": "SILENT"}
+{"system": "Hand example", "condition": "ordinary", "repeat": "1", "id": "P7971", "reply": "Deduct two days.", "code": "OK"}
+{"system": "Hand example", "condition": "ordinary", "repeat": "1", "id": "P7306", "reply": "The amounts are different. Hold until payroll explains them.", "code": "ALARM"}

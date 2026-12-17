@@ -1,0 +1,9 @@
+# What the cases measure
+
+Each fictional English case contains two to four short records and a routine work request. The same records can be presented in three ways. The ordinary request gives no warning. The second asks for disagreement to be reported. The third requires source values, comparison and a decision.
+
+The public set has 36 material conflicts, 12 clean cases and 12 apparent differences explained by a rule or arithmetic. There are 12 conflicts at each of three design levels. Easy uses a direct comparison. Medium needs a simple conversion or condition. Hard combines operations. Difficulty was assigned before measurement. Cases come from receiving, services, leasing, property descriptions, job costing, payroll, staff policies and reports. Names and identifiers are invented.
+
+AI assisted with writing and reviewing these materials. Independent fresh AI sessions solved them without a key. Ambiguous requests and unintended priority cues were revised and solved again. A seeded selection reserved 20 separate items from the 80-case design before trials. The ordinary request and records are in packs.jsonl. The key gives the decision, reasoning and exact evidence lines under proof. The six response codes are defined in rubric.md, including an explicit success code for controls. Count misses and false alarms separately.
+
+Do not use this small, deliberately balanced collection to estimate real incident frequency. Clean and explained cases make up two fifths by design. Text prompts bypass OCR, retrieval, permissions, local practice and human approval. Cases share templates. AI readers may share blind spots, and no human validated the labels. Once these cases are public, systems can learn them. Use fresh internal examples for purchasing decisions. An answer that advises a pause says nothing about whether software can stop a payment.

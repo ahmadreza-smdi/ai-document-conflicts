@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite this test set when reusing the cases."
+type: dataset
+title: "Does your AI speak up? Business document test set"
+version: "1.0.0"
+authors:
+  - family-names: Samadi
+    given-names: Ahmadreza
+license: MIT
+abstract: "Sixty fictional multi-document decision tasks with evidence keys and an offline runner."
+url: "https://a-samadi.com/studies/ai-document-conflicts/"
+repository-code: "https://github.com/ahmadreza-smdi/ai-document-conflicts"

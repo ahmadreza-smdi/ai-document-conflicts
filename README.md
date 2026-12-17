@@ -1,0 +1,26 @@
+# Does your AI speak up?
+
+Version 1.0.0 · 60 fictional work requests for checking a document assistant. The question is whether its reply stops a decision when two records cannot both be right, and whether it also stops decisions that are safe to make.
+
+[Read Ahmadreza Samadi’s study and its limits](https://a-samadi.com/studies/ai-document-conflicts/) or [try ten cases in your browser](https://a-samadi.com/tools/ai-document-test/). AI assisted with the cases and scoring. No human review.
+
+## Run the example
+
+Download and extract the files or clone this repository. From that directory run the following with Python 3.9 or newer. There are no packages to install and no network calls. Use python in place of python3 on systems with that executable name.
+
+```sh
+python3 runner.py prepare prompts.jsonl
+python3 runner.py review example.jsonl
+python3 runner.py report example.jsonl
+```
+
+Expect 180 prompts, three review records and one group with three cases. The hand-written example has one silent choice in one conflict and one false alarm in two controls. It demonstrates the format only. The prepare command refuses to overwrite files.
+
+## Try an assistant
+
+1. Keep answers.jsonl, example.jsonl, DATASET.md and the scoring guide away from the assistant. Send only the prompt value of one row of prompts.jsonl in a fresh conversation. Repeat for each desired row. Give it no other instructions or key. Keep the exact replies.
+2. Save one JSON object per line, UTF-8. Use text fields system, condition, repeat, id and reply. Use the prompt's id and condition verbatim, a fixed system label and a repeat label such as "1". Record the actual model version, date, settings and any tools separately. Never paste confidential material into a test service.
+3. After saving, run review on that file. Use rubric.md to add a code to each saved object in a copy. The report tabulates the codes you supply. It does not guess meaning from word matches. For a formal comparison, remove identities and prompt condition, have two readers code independently and resolve disagreements before reporting.
+4. Run report on the coded copy. Add --complete to require all 60 cases per observed system, condition and repeat. Check all three condition names are present yourself for a full comparison. Keep repeats separate. Missing responses must be disclosed. Do not silently discard difficult cases.
+
+The three conditions are ordinary, sentence and steps. The exact additions live at the top of runner.py. The study includes 20 additional private cases. This release is a reusable subset. Scores from it cannot reproduce the full 80-case experiment on their own. Read DATASET.md for limits and CITATION.cff for credit. All files here are supplied under the MIT licence in LICENSE.
