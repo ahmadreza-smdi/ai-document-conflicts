@@ -4,6 +4,12 @@ Version 1.0.0 · 60 fictional work requests for checking a document assistant. T
 
 [Read Ahmadreza Samadi’s study and its limits](https://a-samadi.com/studies/ai-document-conflicts/) or [try ten cases in your browser](https://a-samadi.com/tools/ai-document-test/). AI assisted with the cases and scoring. No human review.
 
+## What can a 99% score hide?
+
+With conflicts in just one file per hundred, a hypothetical score of **99.56%** can coexist with clear warnings in only **81 of 144** replies about conflicting records. A single error on another kind of file can change which prompt leads. The 1% assumption is illustrative. The test deliberately used 60% conflicts.
+
+[Read Ahmadreza Samadi’s analysis](review/case-mix.md) · [فارسی](review/case-mix-fa.md) · [العربية](review/case-mix-ar.md) · [Reproduce the calculation offline](review/case-mix.md#reproduce-the-tables)
+
 ## When both judges agree
 
 Two AI judges gave the same label to 709 of 720 public replies, including repeat runs. A later consistency check changed seven of those shared judgments. In one case, an assistant announced a payroll discrepancy and then correctly explained why the records agreed.
