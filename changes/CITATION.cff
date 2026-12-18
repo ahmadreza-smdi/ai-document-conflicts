@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this follow-up when reusing the edited examples or comparison results."
+type: dataset
+title: "How do you test whether an AI assistant saw a corrected document?"
+version: "1.0.0"
+date-released: 2026-12-18
+authors:
+  - family-names: Samadi
+    given-names: Ahmadreza
+    website: "https://a-samadi.com/about.html"
+license: MIT
+abstract: "Eighteen fictional document sets, 72 prompts and 54 paired comparisons for testing whether a change to one record affects a business decision."
+url: "https://github.com/ahmadreza-smdi/ai-document-conflicts/tree/main/changes"
+repository-code: "https://github.com/ahmadreza-smdi/ai-document-conflicts"

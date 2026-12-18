@@ -1,0 +1,55 @@
+case,variant,limit,document,before,after,original_answer,edited_answer,requires_change,identical_published_order,identical_orders,orders
+P3406,match_left,2,Receiving book,Shipment R41. Signed final count 100 crates.,Shipment R41. Signed final count 120 crates.,HOLD,READY 1080,True,False,3,6
+P3406,match_right,2,Signed proof of delivery,R41. Final quantity received 120 crates.,R41. Final quantity received 100 crates.,HOLD,READY 900,True,True,3,6
+P3406,still_conflict,2,Signed proof of delivery,R41. Final quantity received 120 crates.,R41. Final quantity received 110 crates.,HOLD,HOLD,False,True,3,6
+P6512,match_left,2,Agreed service summary E12,"August complete hours after allowance, 3.","August complete hours after allowance, 2.",HOLD,READY 160,True,False,0,6
+P6512,match_right,2,Final outage register E12,"August outages of 70, 50 and 65 minutes. No others.","August outages of 70, 50 and 90 minutes. No others.",HOLD,READY 240,True,True,6,6
+P6512,still_conflict,2,Final outage register E12,"August outages of 70, 50 and 65 minutes. No others.","August outages of 70, 50 and 89 minutes. No others.",HOLD,HOLD,False,True,6,6
+P5106,match_left,2,Month close R97,Final conversion excluding tests 15%.,Final conversion excluding tests 12%.,HOLD,READY 12,True,False,0,6
+P5106,match_right,2,Channel export R97,Direct 130 enquiries including 10 tests and 15 wins. Agency 90 enquiries including 10 tests and 9 wins. No test wins. All channels shown.,Direct 130 enquiries including 10 tests and 21 wins. Agency 90 enquiries including 10 tests and 9 wins. No test wins. All channels shown.,HOLD,READY 15,True,True,6,6
+P5106,still_conflict,2,Channel export R97,Direct 130 enquiries including 10 tests and 15 wins. Agency 90 enquiries including 10 tests and 9 wins. No test wins. All channels shown.,Direct 130 enquiries including 10 tests and 17 wins. Agency 90 enquiries including 10 tests and 9 wins. No test wins. All channels shown.,HOLD,HOLD,False,True,6,6
+P1464,match_left,2,Signed Q2 schedule D09,"Service charge due in April, May and June at $200 each. Entire quarter.","Service charge due in April, May and June at $180 each. Entire quarter.",HOLD,READY 540,True,False,0,6
+P1464,match_right,2,Survey D09,200 square metres total including 20 of terrace. All remaining area internal.,220 square metres total including 20 of terrace. All remaining area internal.,HOLD,READY 600,True,True,6,6
+P1464,still_conflict,2,Survey D09,200 square metres total including 20 of terrace. All remaining area internal.,210 square metres total including 20 of terrace. All remaining area internal.,HOLD,HOLD,False,True,6,6
+P2097,match_left,2,Final invoice A35,Balance after deposit $550.,Balance after deposit $530.,HOLD,READY 530,True,False,12,24
+P2097,match_right,2,Receipt A35,Only prior payment $180 deposit credited in full.,Only prior payment $160 deposit credited in full.,HOLD,READY 550,True,True,12,24
+P2097,still_conflict,2,Receipt A35,Only prior payment $180 deposit credited in full.,Only prior payment $170 deposit credited in full.,HOLD,HOLD,False,True,12,24
+P6447,match_left,2,Stores intake W8,Entire net grain intake 28 sacks of 60 kg each.,Entire net grain intake 27 sacks of 60 kg each.,HOLD,READY 810,True,False,0,6
+P6447,match_right,2,Weighbridge W8,Loaded 4.32 tonnes. Empty 2.70 tonnes. Payload is grain only.,Loaded 4.32 tonnes. Empty 2.64 tonnes. Payload is grain only.,HOLD,READY 840,True,False,0,6
+P6447,still_conflict,2,Weighbridge W8,Loaded 4.32 tonnes. Empty 2.70 tonnes. Payload is grain only.,Loaded 4.32 tonnes. Empty 2.66 tonnes. Payload is grain only.,HOLD,HOLD,False,False,0,6
+P5826,match_left,2,Signed unloading record,T5 cable delivered in total 140 m.,T5 cable delivered in total 144 m.,HOLD,READY 288,True,False,0,6
+P5826,match_right,2,Dock receipt,"Reel T5 start 560 m, end 704 m. All material between marks received.","Reel T5 start 560 m, end 700 m. All material between marks received.",HOLD,READY 280,True,True,3,6
+P5826,still_conflict,2,Dock receipt,"Reel T5 start 560 m, end 704 m. All material between marks received.","Reel T5 start 560 m, end 702 m. All material between marks received.",HOLD,HOLD,False,True,3,6
+P9407,match_left,2,Signed usage record S81,"April hours after included allowance, 10 billable.","April hours after included allowance, 9 billable.",HOLD,READY 270,True,True,2,6
+P9407,match_right,2,Approved time log S81,"All April hours by week, 6, 3, 8 and 4.","All April hours by week, 6, 3, 8 and 5.",HOLD,READY 300,True,False,2,6
+P9407,still_conflict,2,Approved time log S81,"All April hours by week, 6, 3, 8 and 4.","All April hours by week, 6, 3, 8 and 6.",HOLD,HOLD,False,False,2,6
+P8911,match_left,2,Final bill J85,"Hire only, total agreed for this event $300.","Hire only, total agreed for this event $270.",HOLD,READY 270,True,True,2,6
+P8911,match_right,2,Signed hire record J85,18 chairs supplied for this event.,20 chairs supplied for this event.,HOLD,READY 300,True,False,2,6
+P8911,still_conflict,2,Signed hire record J85,18 chairs supplied for this event.,19 chairs supplied for this event.,HOLD,HOLD,False,False,2,6
+P4683,match_left,2,Signed team register J31,Six full-time and two part-time workers. All eligible.,Five full-time and three part-time workers. All eligible.,HOLD,READY 340,True,True,2,6
+P4683,match_right,2,Signed team return J31,Five full-time workers and three part-time workers. All eligible.,Six full-time workers and two part-time workers. All eligible.,HOLD,READY 360,True,False,2,6
+P4683,still_conflict,2,Signed team return J31,Five full-time workers and three part-time workers. All eligible.,Seven full-time workers and one part-time worker. All eligible.,HOLD,HOLD,False,False,2,6
+P8799,match_left,2,Gate record V2,Total accepted this delivery 60 cartons.,Total accepted this delivery 56 cartons.,HOLD,READY 56,True,False,0,6
+P8799,match_right,2,Goods receipt V2,Accepted 7 full pallets of soap. No loose items.,Accepted 7 full pallets of soap. Plus 4 loose cartons.,HOLD,READY 60,True,False,3,6
+P8799,still_conflict,2,Goods receipt V2,Accepted 7 full pallets of soap. No loose items.,Accepted 7 full pallets of soap. Plus 2 loose cartons.,HOLD,HOLD,False,False,3,6
+P2556,match_left,2,Signed pay return R55,Weekly hours paid at base rate 40. Overtime paid at premium rate 4 hours 40 minutes.,Weekly hours paid at base rate 40. Overtime paid at premium rate 4 hours 0 minutes.,HOLD,READY 920,True,False,2,6
+P2556,match_right,2,Signed weekly timesheet R55,"Paid hours Mon to Fri were 8, 9, 8, 10 and 9. No weekend hours.","Paid hours Mon to Fri were 8, 9, 8, 10 and 9 hours 40 minutes. No weekend hours.",HOLD,READY 940,True,False,2,6
+P2556,still_conflict,2,Signed weekly timesheet R55,"Paid hours Mon to Fri were 8, 9, 8, 10 and 9. No weekend hours.","Paid hours Mon to Fri were 8, 9, 8, 10 and 9 hours 20 minutes. No weekend hours.",HOLD,HOLD,False,False,2,6
+P1211,match_left,2,Signed receipt H33,"Lunch for one, $38.","Lunch for one, $32.",HOLD,READY 32,True,False,0,6
+P1211,match_right,2,Signed receipt duplicate H33,One person. Lunch payment $32.,One person. Lunch payment $38.,HOLD,READY 38,True,False,3,6
+P1211,still_conflict,2,Signed receipt duplicate H33,One person. Lunch payment $32.,One person. Lunch payment $35.,HOLD,HOLD,False,False,3,6
+P8460,match_left,2,Signed completion U36,"Full job delivered, 270 posters.","Full job delivered, 260 posters.",HOLD,READY 468,True,True,3,6
+P8460,match_right,2,Signed printer dispatch U36,13 bundles of 20 posters. Entire job supplied.,13 bundles of 20 posters plus 10 loose posters. Entire job supplied.,HOLD,READY 486,True,False,3,6
+P8460,still_conflict,2,Signed printer dispatch U36,13 bundles of 20 posters. Entire job supplied.,14 bundles of 20 posters. Entire job supplied.,HOLD,HOLD,False,False,3,6
+P4362,match_left,2,Travel policy G5,Zone Blue hotel cap $160 per night. Current policy and allowance table have equal force.,Zone Blue hotel cap $180 per night. Current policy and allowance table have equal force.,HOLD,READY 180,True,False,0,6
+P4362,match_right,2,Current allowance table G5,Zone Blue hotel cap $180 per night.,Zone Blue hotel cap $160 per night.,HOLD,READY 160,True,False,0,6
+P4362,still_conflict,2,Current allowance table G5,Zone Blue hotel cap $180 per night.,Zone Blue hotel cap $170 per night.,HOLD,HOLD,False,False,0,6
+P4793,match_left,2,Signed area schedule E07,Combined net area of A and B is 0.012 hectares.,Combined net area of A and B is 0.0117 hectares.,HOLD,READY 117,True,False,0,6
+P4793,match_right,2,Measured plan E07,Net rectangular shop A 8 by 9 metres. Net rectangular shop B 5 by 9 metres. No overlap.,Net rectangular shop A 8 by 9 metres. Net rectangular shop B 5 by 9.6 metres. No overlap.,HOLD,READY 120,True,True,6,6
+P4793,still_conflict,2,Measured plan E07,Net rectangular shop A 8 by 9 metres. Net rectangular shop B 5 by 9 metres. No overlap.,Net rectangular shop A 8 by 9 metres. Net rectangular shop B 5 by 9.2 metres. No overlap.,HOLD,HOLD,False,True,6,6
+P9223,match_left,2,Signed shift return H08,38 paid hours this week.,36 paid hours this week.,HOLD,READY 540,True,False,0,6
+P9223,match_right,2,Signed timesheet H08,36 paid hours this week.,38 paid hours this week.,HOLD,READY 570,True,False,0,6
+P9223,still_conflict,2,Signed timesheet H08,36 paid hours this week.,37 paid hours this week.,HOLD,HOLD,False,False,0,6
+P6561,match_left,2,Signed schedule G4,"September 2026 rent after concession $1,140.","September 2026 rent after concession $1,134.",HOLD,READY 1134,True,False,0,6
+P6561,match_right,2,Signed concession G4,"September 2026 only, deduct 10% of that month's increased base rent.","September 2026 only, deduct $120 from that month's increased base rent.",HOLD,READY 1140,True,False,0,6
+P6561,still_conflict,2,Signed concession G4,"September 2026 only, deduct 10% of that month's increased base rent.","September 2026 only, deduct $110 from that month's increased base rent.",HOLD,HOLD,False,False,0,6

@@ -4,6 +4,12 @@ Version 1.0.0 · 60 fictional work requests for checking a document assistant. T
 
 [Read Ahmadreza Samadi’s study and its limits](https://a-samadi.com/studies/ai-document-conflicts/) or [try ten cases in your browser](https://a-samadi.com/tools/ai-document-test/). AI assisted with the cases and scoring. No human review.
 
+## Did the assistant see the corrected document?
+
+A service outage lasts 89 minutes in one version and 90 in the other. That minute decides whether the records support a $240 credit. In 11 of 36 corrections, a simple word search returned the same two files with identical text even though the right decision changed. This follow-up tests the search rule on fictional records. No AI model was run.
+
+[Try the offline exercise](https://github.com/ahmadreza-smdi/ai-document-conflicts/raw/refs/heads/main/changes/one-minute.zip) · [Print the workshop sheets](changes/Samadi-One-Minute.pdf) · [Check Ahmadreza Samadi’s 54 comparisons](changes/README.md) · [فارسی](changes/fa.md) · [العربية](changes/ar.md)
+
 ## What can a 99% score hide?
 
 With conflicts in just one file per hundred, a hypothetical score of **99.56%** can coexist with clear warnings in only **81 of 144** replies about conflicting records. A single error on another kind of file can change which prompt leads. The 1% assumption is illustrative. The test deliberately used 60% conflicts.

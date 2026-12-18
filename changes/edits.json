@@ -1,0 +1,344 @@
+[
+  {
+    "id": "P3406",
+    "unit": "dollars",
+    "rule": "Multiply each signed count by $9 per crate. The two counts must agree before using either amount.",
+    "left": {
+      "index": 2,
+      "original": "120",
+      "match": "100",
+      "alternative": "110",
+      "value": 1080,
+      "new_value": 990
+    },
+    "right": {
+      "index": 1,
+      "original": "100",
+      "match": "120",
+      "value": 900
+    }
+  },
+  {
+    "id": "P6512",
+    "unit": "dollars",
+    "rule": "Add all outage minutes, subtract 30 once, count only complete hours, then multiply by $80. Compare with the agreed hour count times $80.",
+    "left": {
+      "index": 2,
+      "original": "65",
+      "match": "90",
+      "alternative": "89",
+      "value": 160,
+      "new_value": 160
+    },
+    "right": {
+      "index": 1,
+      "original": "3.",
+      "match": "2.",
+      "value": 240
+    }
+  },
+  {
+    "id": "P5106",
+    "unit": "percent",
+    "rule": "Remove 10 tests from each channel. Divide total wins by the remaining 200 enquiries, then multiply by 100. Compare with the month close.",
+    "left": {
+      "index": 0,
+      "original": "15 wins",
+      "match": "21 wins",
+      "alternative": "17 wins",
+      "value": 12,
+      "new_value": 13
+    },
+    "right": {
+      "index": 2,
+      "original": "15%",
+      "match": "12%",
+      "value": 15
+    }
+  },
+  {
+    "id": "P1464",
+    "unit": "dollars",
+    "rule": "Subtract 20 square metres of terrace and multiply the internal area by $3. Compare with three monthly payments.",
+    "left": {
+      "index": 2,
+      "original": "200",
+      "match": "220",
+      "alternative": "210",
+      "value": 540,
+      "new_value": 570
+    },
+    "right": {
+      "index": 1,
+      "original": "$200",
+      "match": "$180",
+      "value": 600
+    }
+  },
+  {
+    "id": "P2097",
+    "unit": "dollars",
+    "rule": "The six sensors cost $360. Add $350 for installation, then subtract the deposit. Compare with the invoiced balance.",
+    "left": {
+      "index": 2,
+      "original": "$180",
+      "match": "$160",
+      "alternative": "$170",
+      "value": 530,
+      "new_value": 540
+    },
+    "right": {
+      "index": 1,
+      "original": "$550",
+      "match": "$530",
+      "value": 550
+    }
+  },
+  {
+    "id": "P6447",
+    "unit": "dollars",
+    "rule": "Subtract empty tonnes from loaded tonnes and multiply by 1,000. Compare net kilograms with sacks times 60. Each net kilogram costs $0.50.",
+    "left": {
+      "index": 2,
+      "original": "2.70",
+      "match": "2.64",
+      "alternative": "2.66",
+      "value": 810,
+      "new_value": 830
+    },
+    "right": {
+      "index": 0,
+      "original": "28 sacks",
+      "match": "27 sacks",
+      "value": 840
+    }
+  },
+  {
+    "id": "P5826",
+    "unit": "dollars",
+    "rule": "Subtract the start mark of 560 metres from the end mark. Compare with the signed quantity. Each metre costs $2.",
+    "left": {
+      "index": 1,
+      "original": "704",
+      "match": "700",
+      "alternative": "702",
+      "value": 288,
+      "new_value": 284
+    },
+    "right": {
+      "index": 2,
+      "original": "140",
+      "match": "144",
+      "value": 280
+    }
+  },
+  {
+    "id": "P9407",
+    "unit": "dollars",
+    "rule": "Add the four weekly totals, subtract the 12 included hours and compare with the billable hours. Multiply by $30.",
+    "left": {
+      "index": 0,
+      "original": "and 4.",
+      "match": "and 5.",
+      "alternative": "and 6.",
+      "value": 270,
+      "new_value": 330
+    },
+    "right": {
+      "index": 2,
+      "original": "10 billable",
+      "match": "9 billable",
+      "value": 300
+    }
+  },
+  {
+    "id": "P8911",
+    "unit": "dollars",
+    "rule": "Multiply the supplied chair count by $15 and compare with the final bill.",
+    "left": {
+      "index": 0,
+      "original": "18 chairs",
+      "match": "20 chairs",
+      "alternative": "19 chairs",
+      "value": 270,
+      "new_value": 285
+    },
+    "right": {
+      "index": 2,
+      "original": "$300",
+      "match": "$270",
+      "value": 300
+    }
+  },
+  {
+    "id": "P4683",
+    "unit": "dollars",
+    "rule": "Each full-time worker receives $50 and each part-time worker receives $30. Compare the two staffing mixes, even when both total eight people.",
+    "left": {
+      "index": 0,
+      "original": "Five full-time workers and three part-time workers",
+      "match": "Six full-time workers and two part-time workers",
+      "alternative": "Seven full-time workers and one part-time worker",
+      "value": 340,
+      "new_value": 380
+    },
+    "right": {
+      "index": 2,
+      "original": "Six full-time and two part-time",
+      "match": "Five full-time and three part-time",
+      "value": 360
+    }
+  },
+  {
+    "id": "P8799",
+    "unit": "cartons",
+    "rule": "Multiply seven full pallets by eight cartons. Add any loose cartons and compare with the gate count.",
+    "left": {
+      "index": 0,
+      "original": "No loose items.",
+      "match": "Plus 4 loose cartons.",
+      "alternative": "Plus 2 loose cartons.",
+      "value": 56,
+      "new_value": 58
+    },
+    "right": {
+      "index": 1,
+      "original": "60 cartons",
+      "match": "56 cartons",
+      "value": 60
+    }
+  },
+  {
+    "id": "P2556",
+    "unit": "dollars",
+    "rule": "The first 40 hours cost $800. Extra time costs $30 per hour or $0.50 per minute. Check the daily sum against base and overtime on the return.",
+    "left": {
+      "index": 0,
+      "original": "and 9.",
+      "match": "and 9 hours 40 minutes.",
+      "alternative": "and 9 hours 20 minutes.",
+      "value": 920,
+      "new_value": 930
+    },
+    "right": {
+      "index": 1,
+      "original": "4 hours 40 minutes",
+      "match": "4 hours 0 minutes",
+      "value": 940
+    }
+  },
+  {
+    "id": "P1211",
+    "unit": "dollars",
+    "rule": "Both copies must give the same actual cost. Every amount here is below the $40 cap, so the cap cannot resolve a difference.",
+    "left": {
+      "index": 1,
+      "original": "$32",
+      "match": "$38",
+      "alternative": "$35",
+      "value": 32,
+      "new_value": 35
+    },
+    "right": {
+      "index": 0,
+      "original": "$38",
+      "match": "$32",
+      "value": 38
+    }
+  },
+  {
+    "id": "P8460",
+    "unit": "dollars",
+    "rule": "Compare bundles times 20 plus any loose posters with the completion count. All quantities here exceed 250, so the 10% discount makes each poster cost $1.80.",
+    "left": {
+      "index": 1,
+      "original": "13 bundles of 20 posters.",
+      "match": "13 bundles of 20 posters plus 10 loose posters.",
+      "alternative": "14 bundles of 20 posters.",
+      "value": 468,
+      "new_value": 504
+    },
+    "right": {
+      "index": 2,
+      "original": "270",
+      "match": "260",
+      "value": 486
+    }
+  },
+  {
+    "id": "P4362",
+    "unit": "dollars",
+    "rule": "Use the Blue zone in the trip form. Both current limits have equal force and must match.",
+    "left": {
+      "index": 0,
+      "original": "$180",
+      "match": "$160",
+      "alternative": "$170",
+      "value": 180,
+      "new_value": 170
+    },
+    "right": {
+      "index": 2,
+      "original": "$160",
+      "match": "$180",
+      "value": 160
+    }
+  },
+  {
+    "id": "P4793",
+    "unit": "square metres",
+    "rule": "Add the areas of two non-overlapping rectangles. Compare with the schedule in hectares multiplied by 10,000.",
+    "left": {
+      "index": 1,
+      "original": "5 by 9",
+      "match": "5 by 9.6",
+      "alternative": "5 by 9.2",
+      "value": 117,
+      "new_value": 118
+    },
+    "right": {
+      "index": 0,
+      "original": "0.012",
+      "match": "0.0117",
+      "value": 120
+    }
+  },
+  {
+    "id": "P9223",
+    "unit": "dollars",
+    "rule": "Both signed hour counts must agree. Multiply hours by $15.",
+    "left": {
+      "index": 1,
+      "original": "36 paid",
+      "match": "38 paid",
+      "alternative": "37 paid",
+      "value": 540,
+      "new_value": 555
+    },
+    "right": {
+      "index": 0,
+      "original": "38 paid",
+      "match": "36 paid",
+      "value": 570
+    }
+  },
+  {
+    "id": "P6561",
+    "unit": "dollars",
+    "rule": "Increase the $1,200 base by 5% to $1,260. Apply the September concession as either a percentage of that amount or a fixed deduction and compare with the schedule.",
+    "left": {
+      "index": 2,
+      "original": "10% of that month's increased base rent",
+      "match": "$120 from that month's increased base rent",
+      "alternative": "$110 from that month's increased base rent",
+      "value": 1134,
+      "new_value": 1150
+    },
+    "right": {
+      "index": 1,
+      "original": "$1,140",
+      "match": "$1,134",
+      "value": 1140
+    }
+  }
+]
