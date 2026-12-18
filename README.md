@@ -4,6 +4,14 @@ Version 1.0.0 · 60 fictional work requests for checking a document assistant. T
 
 [Read Ahmadreza Samadi’s study and its limits](https://a-samadi.com/studies/ai-document-conflicts/) or [try ten cases in your browser](https://a-samadi.com/tools/ai-document-test/). AI assisted with the cases and scoring. No human review.
 
+## When both judges agree
+
+Two AI judges gave the same label to 709 of 720 public replies, including repeat runs. A later consistency check changed seven of those shared judgments. In one case, an assistant announced a payroll discrepancy and then correctly explained why the records agreed.
+
+[See the seven cases and reproduce the count](review/README.md) · [Download the three-reply practice exercise](https://github.com/ahmadreza-smdi/ai-document-conflicts/raw/refs/heads/main/review/practice.html) · [Prepare two independent review forms](review/README.md#run-your-own-two-reader-review)
+
+The companion hides model and instruction labels, compares two sets of judgments and lets you sample agreements. The original experiment used AI scoring without independent human validation. The later check took place after aggregate results were visible.
+
 ## Run the example
 
 Download and extract the files or clone this repository. From that directory run the following with Python 3.9 or newer. There are no packages to install and no network calls. Use python in place of python3 on systems with that executable name.
