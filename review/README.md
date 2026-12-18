@@ -12,6 +12,12 @@ Decide whether to pay a supplier, deduct two days of leave or hold a payroll ent
 
 For offline use, [download the English practice file](https://github.com/ahmadreza-smdi/ai-document-conflicts/raw/refs/heads/main/review/practice.html) and open it in a browser with JavaScript enabled. If the browser displays source, save it as `practice.html` and open the saved copy.
 
+## Which part of the decision should you test?
+
+**A policy disappeared.** Keep every word fixed and swap the file order. [See which two records reach the assistant](file-order.md) when a receipt, a claim and a policy compete for two places. [فارسی](file-order-fa.md) · [العربية](file-order-ar.md)
+
+**A correction changed nothing.** Fix the order and change just one record. [Try a one-minute difference in an outage log](../changes/README.md) that decides whether the records support a $240 credit. Check the input before judging the answer. [فارسی](../changes/fa.md) · [العربية](../changes/ar.md) · [Print the workshop sheets](../changes/Samadi-One-Minute.pdf)
+
 **How much does one judgment matter?** [Change the share of files with a conflict](case-mix.md) to see how a single error can reverse the order of two prompts. The example uses first replies only, with the reserved cases included as totals. [فارسی](case-mix-fa.md) · [العربية](case-mix-ar.md)
 
 ## What changed after the judges agreed?

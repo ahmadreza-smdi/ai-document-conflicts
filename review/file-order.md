@@ -67,4 +67,6 @@ The [script](order_check.py) reads the [public cases](../packs.jsonl) and checks
 
 This is an AI-assisted calculation on a fictional test set. No assistant generated answers for this comparison. It measures a simple word-matching rule. It cannot tell you how a commercial service ranks documents or whether a missing source would change the final answer.
 
+[What if the file order stays fixed and a number changes?](../changes/README.md) In a separate exercise, the last outage lasts 89 minutes in one version and 90 in another. Try to tell which version supports the credit using only the two files returned by search.
+
 **Suggested citation** · Ahmadreza Samadi (2026). [Could changing the file order hide the policy?](https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/review/file-order.md) Analysis of the [business document test set](../DATASET.md), version 1.0.0.
