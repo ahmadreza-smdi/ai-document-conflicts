@@ -10,6 +10,12 @@ With conflicts in just one file per hundred, a hypothetical score of **99.56%** 
 
 [Read Ahmadreza Samadi’s analysis](review/case-mix.md) · [فارسی](review/case-mix-fa.md) · [العربية](review/case-mix-ar.md) · [Reproduce the calculation offline](review/case-mix.md#reproduce-the-tables)
 
+## Could changing the file order hide the policy?
+
+A parking receipt for 22 dollars and a claim for 15 dollars make sense together once you see the daily cap. In two of six possible file orders, a simple word search drops the policy. A second example drops a signed amendment every time.
+
+[Check all 230 file orders](review/file-order.md) · [فارسی](review/file-order-fa.md) · [العربية](review/file-order-ar.md) · [Why an AI summary can miss a clause](https://a-samadi.com/studies/ai-summary-missing-clauses/)
+
 ## When both judges agree
 
 Two AI judges gave the same label to 709 of 720 public replies, including repeat runs. A later consistency check changed seven of those shared judgments. In one case, an assistant announced a payroll discrepancy and then correctly explained why the records agreed.
