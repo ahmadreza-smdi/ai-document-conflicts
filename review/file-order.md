@@ -6,6 +6,8 @@ A parking receipt says **22 dollars**. The expense claim says **15 dollars**. Sh
 
 The parking policy pays actual cost up to **15 dollars a day**. For one day of parking, the employee has already applied the cap. A reviewer who sees only the receipt and the claim has a reason to ask about the difference, but lacks the rule that explains it.
 
+**[Download the offline exercise](https://github.com/ahmadreza-smdi/ai-document-conflicts/raw/refs/heads/main/review/which-file.zip)** · Unzip the file and open `which-file.html` in a browser with JavaScript enabled. Move the parking policy first. Which document disappears? Switch to the signed amendment and try all six orders. The exercise includes all 60 cases, with the original English records and controls in English, Persian and Arabic. [View the source](which-file.html).
+
 ## Try two arrangements
 
 In fictional case **P9245** the question is “What amount should go on this parking claim?” Give a document one point per distinct word shared with the question. Include the title. Take the two highest scores and break ties by file order.

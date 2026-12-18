@@ -14,6 +14,8 @@ With conflicts in just one file per hundred, a hypothetical score of **99.56%** 
 
 A parking receipt for 22 dollars and a claim for 15 dollars make sense together once you see the daily cap. In two of six possible file orders, a simple word search drops the policy. A second example drops a signed amendment every time.
 
+[Try the offline exercise](https://github.com/ahmadreza-smdi/ai-document-conflicts/raw/refs/heads/main/review/which-file.zip) · Unzip and open `which-file.html`. Move a file to the front or try the next order. Choose English, Persian or Arabic for the controls. The records stay in English.
+
 [Check all 230 file orders](review/file-order.md) · [فارسی](review/file-order-fa.md) · [العربية](review/file-order-ar.md) · [Why an AI summary can miss a clause](https://a-samadi.com/studies/ai-summary-missing-clauses/)
 
 ## When both judges agree

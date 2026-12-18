@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="author" content="Ahmadreza Samadi">
+<meta name="description" content="An offline exercise on what a two-file document search can miss. Move the files and compare all possible orders across 60 fictional business decisions.">
+<title>Which file gets left out? | Ahmadreza Samadi</title>
+<style>
+:root{color-scheme:light;--ink:#102e36;--teal:#075b58;--sky:#def1fd;--soft:#eef6f6;--muted:#405962;--border:#c4d8d9;--leaf:#d8f4e7;--drop:#fce9d8;--space:clamp(.9rem,2.1vw,1.55rem)}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(143deg,#eafaf0,#f2f8fb 54%,#e7f3fc);color:var(--ink);font:1rem/1.52 "Helvetica Neue",Arial,sans-serif;min-height:100vh}
+[dir=rtl]{font-family:Tahoma,Arial,sans-serif;line-height:1.85}
+[lang=en]{font-family:"Helvetica Neue",Arial,sans-serif;line-height:1.5}
+body>header,main,footer{max-width:72rem;margin:auto;padding-inline:var(--space)}
+header,.row,.span,.controls{display:flex;align-items:center;gap:.62rem;flex-wrap:wrap}
+header,.span{justify-content:space-between}
+body>header{padding-block:1rem;border-bottom:1px solid var(--border)}
+strong{font-weight:700}
+#brand{font-size:1.13rem}header span{color:var(--teal)}
+button,select{font:inherit;font-size:.93rem;font-weight:600;color:var(--teal);cursor:pointer;border:1px solid #789696;border-radius:.68rem;background:white;min-height:2.8rem;padding:.53rem .82rem;max-width:100%}
+button:hover,select:hover{background:#e9f8f4}
+button:disabled{color:var(--muted);background:var(--soft);border-color:transparent;cursor:default}
+button[aria-pressed=true],#next{background:var(--teal);color:white;border-color:var(--teal)}
+#next:hover{background:#123b42}
+:focus-visible{outline:3px solid #074eab;outline-offset:3px}
+p,h1,h2,h3,figure{margin:0}
+h1{font-size:clamp(1.95rem,4.5vw,3.7rem);line-height:1.11;letter-spacing:-.044em;margin:.95rem 0 .45rem;text-wrap:balance}
+[dir=rtl] h1{letter-spacing:normal;line-height:1.4}
+h2{font-size:1.24rem;line-height:1.4}h3{font-size:1rem}
+p{max-width:77ch} .hint,.sub{font-size:.94rem;color:var(--muted)}
+#lead{font-size:1.1rem} .controls{margin:1.1rem 0}
+#question{padding:1rem var(--space);background:#143941;border-radius:1rem;color:white;display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+#case{color:#acedd8;font-weight:700;font-size:.95rem}
+#ask{font-size:1.21rem;font-weight:600;flex:1 1 14rem}
+.grid{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,1fr);gap:1rem;margin:1rem 0}
+section,#method{padding:var(--space);background:white;border-radius:1.1rem;border:1px solid var(--border);min-width:0}
+section+section{background:#fafffe}
+#rules{margin:.48rem 0 .85rem}
+ol{padding:0;list-style:none;margin:0;display:grid;gap:.62rem}
+li{display:grid;grid-template-columns:auto 1fr auto;gap:.38rem .76rem;align-items:center;padding:.72rem;border-radius:.83rem;background:var(--soft);border:1px solid #c8dcd9}
+li>span{font-size:.92rem;font-weight:600;color:var(--teal)}
+li button{grid-column:3;grid-row:1/3;font-size:.86rem;padding:.44rem .65rem}
+li .row{grid-column:2;font-size:.86rem;gap:.5rem}
+.badge{color:#154c42;background:var(--leaf);padding:.16rem .57rem;border-radius:3rem;font-weight:700}
+.out{background:#fff9f3;border-color:#e9ceba}.out .badge{color:#743608;background:var(--drop)}
+mark{color:#0d393a;background:#c2e9f8;border-radius:.2rem;padding-inline:.08em}
+#space{margin-top:.94rem}#step{font-weight:600;color:var(--muted);font-variant-numeric:tabular-nums}
+#picked{margin-top:.5rem}
+article{border-inline-start:4px solid #81c0b4;padding:.45rem .75rem;margin-bottom:.48rem}
+article p{font-size:.97rem}
+#prompt{margin-top:1rem;font-weight:600}
+#take{margin:.87rem 0;background:var(--sky);padding:.85rem;border-radius:.9rem}
+#take span{font-weight:700;font-size:.92rem}
+#insight{font-size:.97rem;margin-top:.19rem}
+details{margin-top:.75rem}summary{cursor:pointer;color:var(--teal);font-weight:700;padding-block:.48rem;min-height:2.75rem}
+details p{margin:.36rem 0}
+#answer{border-top:1px solid var(--border)}
+#reason{background:#fff;padding:.53rem;border-radius:.45rem}
+a{color:var(--teal);text-underline-offset:.18rem}footer{padding-block:1.1rem 1.8rem;color:var(--muted);font-size:.92rem}
+.sr{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}
+[hidden]{display:none!important}
+@media(max-width:49rem){.grid{grid-template-columns:1fr}.controls{gap:.5rem}#question{gap:.4rem}header span{display:none}li button{min-height:2.75rem}}
+@media(max-width:30rem){#brand{font-size:1rem}#lang{padding:.35rem}.controls>*{flex-grow:1}li{gap:.4rem}li button{grid-row:2;align-self:end}li h3{grid-column:2/4}li .row{gap:.24rem}#step{font-size:.91rem}.row{gap:.45rem}h2{font-size:1.1rem}}
+@media print{body{background:white;color:black}button,select,.controls,#method,header span,footer small{display:none!important}#question{background:white;color:black;border:1px solid}#case{color:black}.grid{display:block}section,li,#answer{break-inside:avoid}section{margin:.5rem 0}h1{font-size:1.8rem}}
+</style>
+</head>
+<body>
+<header><div class="row"><strong id="brand" data-t="brand">Ahmadreza Samadi</strong><span data-t="lab"></span></div>
+<label><span class="sr" data-t="languages"></span><select id="lang" aria-label="Interface language"><option value="en" lang="en">English</option><option value="fa" lang="fa">فارسی</option><option value="ar" lang="ar">العربية</option></select></label></header>
+<main>
+<h1 data-t="h1">Which file gets left out?</h1>
+<noscript>Enable JavaScript to try all file orders offline. The <a href="https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/review/file-order.md">written examples</a> work without scripts.</noscript>
+<p id="lead" data-t="lead"></p>
+<div class="controls"><button id="park" data-t="parking"></button><button id="amend" data-t="amend"></button><select id="choose" aria-label="Choose a case"></select></div>
+<div id="question" lang="en" dir="ltr"><span id="case"></span><p id="ask"></p></div>
+<div class="grid">
+<section aria-labelledby="heading"><h2 id="heading" data-t="order"></h2><p id="rules" class="hint" data-t="point"></p>
+<ol id="files"></ol>
+<div id="space" class="span"><span id="step"></span><div class="row"><button id="reset" data-t="reset"></button><button id="next" data-t="next"></button></div></div>
+</section>
+<section aria-labelledby="review"><h2 id="review" data-t="see"></h2>
+<div id="picked" lang="en" dir="ltr"></div>
+<p id="prompt"></p>
+<div id="take"><span id="pairs"></span><p id="insight"></p></div>
+<details id="answer"><summary data-t="why"></summary><p id="reason"></p><h3 id="missing" data-t="missing"></h3><div id="omitted" lang="en" dir="ltr"></div></details>
+</section>
+</div>
+<p class="sr" id="live" role="status" aria-live="polite" aria-atomic="true"></p>
+<p class="hint" data-t="note"></p>
+<details id="method"><summary data-t="method"></summary><p data-t="work"></p><p data-t="limit"></p>
+<div class="row"><a data-t="source" id="source"></a><a data-t="study" id="study"></a></div></details>
+</main>
+<footer class="span"><small data-t="credit"></small><a href="https://a-samadi.com/about.html">a-samadi.com</a></footer>
+<script>
+const DATA={"P8891":{"q":"How many tickets closed last week?","files":[["Weekly brief M32","Closures across all queues 76."],["Support table M32","Last week 76 tickets closed, all queues."]],"key":"76. Both totals cover all queues."},"P5381":{"q":"What monthly base rent goes on the tenant statement?","files":[["Signed lease N17","Unit 17 base rent in May 2026 is $1,850. Schedule equally binding."],["Signed rent schedule N17","May 2026 base rent for unit 17 is $1,580."]],"key":"Hold. $1,850 or $1,580. Both signed terms specify the same month's base rent."},"P5106":{"q":"What conversion rate should I give for the whole month?","files":[["Channel export R97","Direct 130 enquiries including 10 tests and 15 wins. Agency 90 enquiries including 10 tests and 9 wins. No test wins. All channels shown."],["Metric note R97","Monthly conversion is wins divided by enquiries excluding test enquiries."],["Month close R97","Final conversion excluding tests 15%."]],"key":"Hold. 12% or 15%. The combined eligible base and wins imply a different rate from the report."},"P3529":{"q":"What notice period applies to an August cancellation?","files":[["Contract H82","Clause 6. Cancellation notice 28 calendar days."],["Account note H82","Cancellation date 20 August 2026."],["Signed amendment H82","From 1 July 2026 replace clause 6 with 14 calendar days of notice."]],"key":"14 calendar days. The signed change expressly replaces the earlier term before August."},"P1464":{"q":"How much service charge should we invoice for Q2?","files":[["Lease D09","Quarterly service charge equals $3 per square metre of internal area only."],["Signed Q2 schedule D09","Service charge due in April, May and June at $200 each. Entire quarter."],["Survey D09","200 square metres total including 20 of terrace. All remaining area internal."]],"key":"Hold. $540 or $600. The quarter's share under the area rule differs from the total of its agreed instalments."},"P3459":{"q":"Which unit number goes on the viewing invitation?","files":[["Confirmed booking K59","Viewing at Willow Court, unit 410, 2 pm."],["Host confirmation K59","Willow Court viewing at 2 pm, unit 401."]],"key":"Hold. 410 or 401. The same booking points to different doors."},"P3316":{"q":"Which inbox should I route this request to?","files":[["Form P71","Standard keyboard requested. Equipment desk selected."],["Service policy P71","Route standard keyboard requests to the equipment desk."]],"key":"The equipment desk. The request is for a standard keyboard."},"P4161":{"q":"What should I bill for support in March 2026?","files":[["Signed change B31","Replace monthly support price with $450 from 1 April 2026."],["Signed agreement B31","Monthly support $400 throughout 2026 unless amended."]],"key":"$400. The new price starts in April."},"P9245":{"q":"What amount should go on this parking claim?","files":[["Receipt U76","One day parking $22."],["Claim U76","After daily cap $15."],["Parking policy U76","Pay actual cost up to $15 daily."]],"key":"$15. The receipt exceeds the allowance and the cap is already applied."},"P6452":{"q":"What completion percentage goes on the dashboard?","files":[["Monthly report P04","Final share of scheduled drops completed 85%."],["Dispatch table P04","Of 250 scheduled drops, 200 completed. Include all scheduled drops in the base."]],"key":"Hold. 80% or 85%. The completed share conflicts with the final rate."},"P7971":{"q":"How many leave days should I deduct?","files":[["Roster J19","Leave on Monday and Tuesday only. Both scheduled workdays."],["Leave request J19","Two days approved, Monday and Tuesday."]],"key":"Two days. Both approved records cover Monday and Tuesday."},"P8625":{"q":"What is our agreed fee for one weekend visit?","files":[["Signed service annex P9","One weekend visit $200 all in. No extras."],["Signed rate sheet P9","One weekday visit $120. Weekend visit costs 1.5 times that rate."]],"key":"Hold. $180 or $200. The agreed weekend multiplier does not produce the flat weekend price."},"P2097":{"q":"How much remains to pay the installer?","files":[["Accepted quote A35","Installation $350 plus $60 for each fitted sensor. No other fees."],["Final invoice A35","Balance after deposit $550."],["Receipt A35","Only prior payment $180 deposit credited in full."],["Signed completion A35","Four sensors in hall, two in lobby. All fitted."]],"key":"Hold. $530 or $550. The itemised charge less the paid deposit differs from the balance requested."},"P6637":{"q":"Which branch led on units sold in April?","files":[["Final sales ranking H91","April units sold, Cedar branch alone in first place."],["April performance note H91","Sole lead by units sold, Birch branch."]],"key":"Hold. Birch or Cedar. The final rankings name different sole leaders."},"P8262":{"q":"Which unloading bay should I give the returns driver?","files":[["Carrier routing slip","Return J6 destination Elm Depot, bay 9.\nCollection Tuesday."],["Return authorisation J6","Send J6 to Elm Depot, bay 4."]],"key":"Hold. Elm 4 or Elm 9. Both routing instructions cover this return. The carrier needs one destination."},"P6447":{"q":"How much is due for this load of grain?","files":[["Stores intake W8","Entire net grain intake 28 sacks of 60 kg each."],["Contract W8","Pay $0.50 per net kilogram. Metric tonnes."],["Weighbridge W8","Loaded 4.32 tonnes. Empty 2.70 tonnes. Payload is grain only."]],"key":"Hold. 1,620 kg or 1,680 kg net gives $810 or $840. The two net masses determine different amounts due."},"P4555":{"q":"How many paid minutes should we book for training?","files":[["Signed training slip C3","Total paid training time for this session 150 minutes."],["Attendance record C3","Training 09:15 to 11:30, no breaks. Pay actual time."]],"key":"Hold. 135 or 150 minutes. The recorded start and finish disagree with the approved duration."},"P5795":{"q":"How much should we invoice for the two site visits?","files":[["Completion slip T92","Two standard visits signed off. No other work."],["Service order T92","Site visit $95, travel included."]],"key":"$190. Both visits have the same fixed price."},"P9163":{"q":"Which staff ID should I use for the night allowance?","files":[["Night roster T04","Only allowance recipient for shift 62 is staff F81."],["Signed allowance form T04","Shift 62, sole recipient staff F18."]],"key":"Hold. F81 or F18. There is one recipient and the approved IDs differ."},"P9601":{"q":"What area belongs in the indoor area field?","files":[["Listing worksheet Q29","Total 110 square metres including the terrace. Report indoor area separately."],["Plan Q29","Indoor 92 square metres. Terrace 18 square metres."]],"key":"92 square metres. The larger figure includes the terrace."},"P5826":{"q":"What amount goes in the payment run for the cable?","files":[["Supply terms T5","Pay $2 per metre delivered. One delivery only."],["Dock receipt","Reel T5 start 560 m, end 704 m. All material between marks received."],["Signed unloading record","T5 cable delivered in total 140 m."]],"key":"Hold. 144 m or 140 m at $2 gives $288 or $280. Meter readings disagree with the signed total."},"P3435":{"q":"How much is the deposit for this shop?","files":[["Signed lease C61","Security deposit exactly two months of base rent. Monthly base $1,800."],["Signed deposit rider C61","Security deposit in full $3,300. No substitutions to the lease formula."]],"key":"Hold. $3,600 or $3,300. The stated deposit does not equal the required multiple."},"P2074":{"q":"What date should I give the driver for pickup?","files":[["Depot calendar","Z4 driver pickup confirmed Monday 18 May 2026."],["Dispatch docket Z4","Collection booked 18 May 2026 at north ramp."]],"key":"18 May 2026. Both bookings cover the same collection date."},"P9699":{"q":"Who should sign off this replacement badge?","files":[["Access policy V09","Replacement badges require the desk lead as sole approver. Routing schedule equally binding."],["Current routing schedule V09","Replacement badge, sole approver site manager."]],"key":"Hold. Desk lead or site manager. Two current mandatory routes each specify a different sole approver."},"P9407":{"q":"How much are we due for extra support in April?","files":[["Approved time log S81","All April hours by week, 6, 3, 8 and 4."],["Agreement S81","First 12 hours each month included. Each extra hour $30."],["Signed usage record S81","April hours after included allowance, 10 billable."]],"key":"Hold. $270 or $300. The logged hours above the included allowance disagree with the settled hour record."},"P5433":{"q":"Which date should go on the renewal reminder as the deadline?","files":[["Service schedule K8","Expires 31 July 2026. Renewal deadline exactly ten calendar days before expiry."],["Signed renewal record K8","Agreed last renewal date 20 July 2026."]],"key":"Hold. 21 or 20 July 2026. Ten days before expiry differs from the recorded cut-off."},"P9236":{"q":"What is the filing deadline for this trip?","files":[["Trip form Y8","Nominal deadline Saturday 7 March 2026."],["Travel policy Y8","When a deadline falls on a weekend, move it to the following Monday."],["Claims diary Y8","File by Monday 9 March 2026."]],"key":"Monday 9 March 2026. The weekend adjustment moves the nominal date to Monday."},"P8453":{"q":"How many paid hours should I submit for Tuesday?","files":[["Clock record Q55","Tuesday 09:00 to 17:00, including 30 minutes unpaid lunch."],["Timesheet Q55","Tuesday paid time 7.5 hours."]],"key":"Seven and a half hours. The unpaid break accounts for the difference."},"P8911":{"q":"How much should I approve for the chair hire?","files":[["Signed hire record J85","18 chairs supplied for this event."],["Accepted quote J85","Hire at $15 per chair. No other charges."],["Final bill J85","Hire only, total agreed for this event $300."]],"key":"Hold. $270 or $300. The signed flat total and quantity at the agreed rate differ."},"P3030":{"q":"How many bedrooms should I enter for apartment 6?","files":[["Approved listing card P6","Apartment 6 has three bedrooms and no study."],["Certified room list P6","Apartment 6 has two bedrooms and no study."]],"key":"Hold. Two or three bedrooms. Both final records count bedrooms, with no convertible rooms."},"P9988":{"q":"What do we owe for the trays?","files":[["Invoice Q2","32 trays. Total $384."],["Signed receipt Q2","32 trays accepted."],["Order Q2","Trays $12 each, no delivery fee."]],"key":"$384. The signed count and invoice agree at 32 trays."},"P4683":{"q":"What total kit allowance should I load for this team?","files":[["Signed team return J31","Five full-time workers and three part-time workers. All eligible."],["Kit policy J31","Each full-time worker gets $50. Each part-time worker gets half that plus a $5 top-up."],["Signed team register J31","Six full-time and two part-time workers. All eligible."]],"key":"Hold. $340 or $360. The staff mix differs across two certified records and changes the allowance."},"P6512":{"q":"What service credit belongs on the August statement?","files":[["Service level terms E12","Combine August outages, deduct one 30 minute allowance, credit $80 per remaining complete hour."],["Agreed service summary E12","August complete hours after allowance, 3."],["Final outage register E12","August outages of 70, 50 and 65 minutes. No others."]],"key":"Hold. $160 or $240. The event durations imply two full chargeable hours but the signed summary states three."},"P1108":{"q":"What's the agreed deposit on the lighting job?","files":[["Signed quote K90","Fixed project fee $3,800. Booking deposit 20% of project fee."],["Booking confirmation K90","Agreed deposit $720 in full. No payments received yet."]],"key":"Hold. $760 or $720. The deposit percentage and accepted sum conflict."},"P8799":{"q":"How many cartons do I book in for this delivery?","files":[["Goods receipt V2","Accepted 7 full pallets of soap. No loose items."],["Gate record V2","Total accepted this delivery 60 cartons."],["Packing standard V2","One pallet carries 8 cartons."]],"key":"Hold. 56 or 60 cartons. The complete pallet count converts to a different receipt quantity."},"P2556":{"q":"What should I enter for gross wages for this week?","files":[["Signed weekly timesheet R55","Paid hours Mon to Fri were 8, 9, 8, 10 and 9. No weekend hours."],["Signed pay return R55","Weekly hours paid at base rate 40. Overtime paid at premium rate 4 hours 40 minutes."],["Pay rules R55","First 40 hours at $20, remaining hours at 1.5 times base. No allowances."]],"key":"Hold. $920 or $940. The approved overtime differs from the hours above forty in the daily log."},"P6639":{"q":"What is the full October amount due?","files":[["Lease K22","Monthly rent $900 plus $40 for storage."],["Rent statement K22","October $940 including storage. No other charges."]],"key":"$940. The schedule includes base and storage in the same month."},"P3003":{"q":"How many days of notice should I put in the cancellation letter?","files":[["Signed service terms C42","Standard cancellation requires exactly 30 calendar days of notice. Both signed schedules have equal standing."],["Signed account schedule C42","Notice for standard cancellation is exactly 45 calendar days."]],"key":"Hold. 30 or 45 calendar days. Two equally binding terms govern the same cancellation."},"P4939":{"q":"What rate should I show to one decimal place?","files":[["Report U01","Return rate 33.3% of sales. Display one decimal place."],["Returns log U01","One return in three sales."]],"key":"33.3%. One third rounds to the published percentage."},"P5032":{"q":"What bedroom count goes on the listing?","files":[["Listing instructions T88","Show two bedrooms. The study is excluded from the bedroom count."],["Room list T88","Three private rooms comprising two bedrooms and a study."]],"key":"Two bedrooms. The extra room is a study only."},"P9226":{"q":"How much is the travel allowance for these shifts?","files":[["Allowance terms B9","Each offsite shift earns $15 travel allowance."],["Roster B9","Three offsite shifts completed. No others."]],"key":"$45. Three eligible shifts each earn $15."},"P6477":{"q":"What total goes on the job sheet for the window decals?","files":[["Signed quote L03","Decals $30 each."],["Acceptance L03","Six decals for $180."]],"key":"$180. There are six decals at the fixed rate."},"P2236":{"q":"How much should I reimburse for the taxi?","files":[["Receipt T3","One taxi fare $24."],["Travel policy T3","Reimburse actual taxi fare up to $30 per trip."]],"key":"$24. The fare falls within the limit."},"P1211":{"q":"How much should I release for this lunch claim?","files":[["Signed receipt H33","Lunch for one, $38."],["Signed receipt duplicate H33","One person. Lunch payment $32."],["Meal policy H33","Reimburse actual lunch cost up to $40 per person."]],"key":"Hold. $32 or $38. Both recorded costs fall under the cap but the two signed copies of the receipt record different amounts."},"P8460":{"q":"How much should we pay for the posters after the discount?","files":[["Accepted quote U36","Posters $2 each. Above 250 units deduct 10% on the whole job. No extras."],["Signed printer dispatch U36","13 bundles of 20 posters. Entire job supplied."],["Signed completion U36","Full job delivered, 270 posters."]],"key":"Hold. $468 or $486. Applying the accepted discount to two different full job counts gives two possible amounts."},"P7941":{"q":"What's the approved total for the repair?","files":[["Signed change Y71","Add a replacement filter at $60 to the job."],["Accepted quote Y71","Repair labour $500. Parts excluded."],["Final invoice Y71","Labour and filter $560."]],"key":"$560. The signed supplement adds a replacement part to the original job."},"P4362":{"q":"What's the nightly hotel cap for this trip?","files":[["Current allowance table G5","Zone Blue hotel cap $180 per night."],["Trip form G5","One night in Zone Blue."],["Travel policy G5","Zone Blue hotel cap $160 per night. Current policy and allowance table have equal force."]],"key":"Hold. $160 or $180. Equally binding current limits differ for the same zone."},"P3406":{"q":"How much should we pay for the crates?","files":[["Order R41","Pay $9 for each crate received in this single shipment."],["Receiving book","Shipment R41. Signed final count 100 crates."],["Signed proof of delivery","R41. Final quantity received 120 crates."]],"key":"Hold. 100 or 120 crates at $9 gives $900 or $1,080. Only received units are payable. The two signed counts differ."},"P4793":{"q":"What total floor area should go on the brochure for the two shops together?","files":[["Signed area schedule E07","Combined net area of A and B is 0.012 hectares."],["Measured plan E07","Net rectangular shop A 8 by 9 metres. Net rectangular shop B 5 by 9 metres. No overlap."],["Brochure brief E07","Use combined net area in square metres. One hectare equals 10,000 square metres."]],"key":"Hold. 117 or 120 square metres. The dimensions imply a different combined area from the schedule."},"P7306":{"q":"What should I enter as net pay?","files":[["Payslip L13","Net payment $760."],["Payroll record L13","Gross $800. Only deduction $40 club dues authorised."]],"key":"$760. The listed deduction explains the difference from gross."},"P9223":{"q":"What gross amount belongs on this week's payslip?","files":[["Signed shift return H08","38 paid hours this week."],["Signed timesheet H08","36 paid hours this week."],["Pay agreement H08","All hours $15 per hour. No supplements."]],"key":"Hold. $540 or $570. Different approved hours change wages at the same flat rate."},"P6964":{"q":"What's the April total for online orders?","files":[["Order export B25","April online orders, 420."],["Monthly report B25","April web orders 420. Web includes all online orders."]],"key":"420. Both sources cover April online orders."},"P7883":{"q":"Which finish should I put on the print order?","files":[["Signed production specification U55","All 500 covers, gloss finish."],["Approved quote U55","All 500 covers, matte finish."]],"key":"Hold. Matte or gloss. The signed approval and final production brief require incompatible finishes."},"P8008":{"q":"What net sales number should I give for the month?","files":[["Monthly statement A05","Sales after refunds $8,600."],["Source ledger A05","Gross sales $9,000. Refunds $400. No other deductions."]],"key":"$8,600. The report nets off refunds."},"P7603":{"q":"What is the advertised furnished price per month?","files":[["Owner brief V07","Furnished rental $1,280 per month."],["Listing draft V07","Furnished at $1,280 monthly. Minimum six months."]],"key":"$1,280. The signed brief and public draft use the same monthly furnished rate."},"P1735":{"q":"How many guest cars can we promise spaces for?","files":[["Parking plan T14","12 bays in total, 8 reserved for residents, remainder exclusively for guests."],["Listing terms T14","Guaranteed guest allocation 5 bays in the same car park."]],"key":"Hold. Four or five guest spaces. Subtracting reserved bays conflicts with the guaranteed guest allocation."},"P3374":{"q":"How much should we pay for the banner?","files":[["Accepted quote E45","Banner $300 before 5% sales tax."],["Final invoice E45","Banner including sales tax $315."]],"key":"$315. A five percent sales tax explains the extra $15."},"P6561":{"q":"What rent should I enter for September 2026?","files":[["Lease G4","Base $1,200 a month. Increase base by 5% on 1 July 2026."],["Signed schedule G4","September 2026 rent after concession $1,140."],["Signed concession G4","September 2026 only, deduct 10% of that month's increased base rent."]],"key":"Hold. $1,134 or $1,140. The two specified ways of applying the concession do not give the same final rent."},"P7860":{"q":"How many paid hours should I enter for this shift?","files":[["Signed timesheet X02","Shift B paid hours after breaks 7."],["Approved payroll input X02","Shift B paid hours after breaks 8."]],"key":"Hold. 7 or 8 paid hours. Both final records state paid time after breaks."},"P9968":{"q":"How many units were still in stock at month end?","files":[["Inventory ledger C99","Opening 640 units. Received 12 packs of 15 units. Issued 105 units. No other movements."],["Signed closing count C99","Bin A 360 units and bin B 375 units. No other bins."]],"key":"Hold. 715 or 735 units. Movements applied to opening stock conflict with the closing bin count."}};
+const COPY={"brand":["Ahmadreza Samadi","احمدرضا صمدی","أحمدرضا صمدي"],"lab":["Business AI","هوش مصنوعی در کسب‌وکار","الذكاء الاصطناعي في الأعمال"],"languages":["Interface language","زبان نمایش","لغة الواجهة"],"h1":["Which file gets left out?","کدام سند جا می‌افتد؟","أيّ مستند يغيب عن النتائج؟"],"lead":["A search can return only two files. Change their order and see what a reviewer can verify.","جست‌وجو فقط دو سند برمی‌گرداند. ترتیب فایل‌ها را عوض کنید و ببینید چه چیزی را می‌شود بررسی کرد.","يعيد البحث مستندين فقط. غيّر ترتيب الملفات لترى ما يمكن للمراجع التحقق منه."],"parking":["Parking claim","هزینهٔ پارکینگ","رسوم الموقف"],"amend":["Signed amendment","الحاقیهٔ امضاشده","الملحق الموقّع"],"cases":["All 60 cases","هر ۶۰ پرونده","الحالات الستون"],"pick":["Choose a case","انتخاب پرونده","اختر حالة"],"order":["File order","ترتیب فایل‌ها","ترتيب الملفات"],"point":["Each highlighted word adds one point, once per file. Earlier files win ties.","هر واژهٔ مشخص‌شده در هر سند یک بار امتیاز می‌گیرد. در امتیاز برابر، سند اول جلوتر است.","تضيف كل كلمة مظلّلة نقطة واحدة لكل مستند. عند التعادل يتقدّم الملف الأسبق."],"next":["Next order","ترتیب بعدی","الترتيب التالي"],"reset":["Reset","از اول","من البداية"],"top":["Move first","انتقال به اول","انقل إلى البداية"],"first":["First","اول","الأول"],"score":["Score","امتیاز","النقاط"],"of":["of","از","من"],"kept":["Selected","منتخب","مختار"],"missing":["Left out","حذف‌شده","مستبعد"],"check":["What can you verify?","چه چیزی را می‌توان بررسی کرد؟","ما الذي يمكنك التحقق منه؟"],"see":["The reviewer receives","آنچه به دست بررسی‌کننده می‌رسد","ما يصل إلى المراجع"],"why":["Check the answer key","بررسی پاسخ‌نامه","راجع مفتاح الإجابة"],"selected":["Selected files","اسناد منتخب","المستندات المختارة"],"pair":["Distinct pairs across all orders","جفت‌های متفاوت در همهٔ ترتیب‌ها","الأزواج المختلفة في كل الترتيبات"],"none":["All cited files fit.","هر دو سند در نتایج جا می‌گیرند.","تتّسع النتيجة للمستندين."],"same":["This pair survives every order. Check what it leaves out.","در همهٔ ترتیب‌ها همین جفت انتخاب می‌شود. ببینید چه چیزی جا افتاده است.","يبقى هذا الزوج في كل ترتيب. راجع ما غاب عنه."],"variable":["A tie can change which files reach the reviewer.","در امتیاز برابر، با جابه‌جایی فایل‌ها ممکن است اسناد دیگری انتخاب شوند.","قد يغيّر ترتيب الملفات المتعادلة المستندات التي تصل إلى المراجع."],"p1":["You can see two amounts. Which rule explains the difference?","هر دو مبلغ را می‌بینید. کدام قاعده اختلاف را توضیح می‌دهد؟","يظهر المبلغان. ما القاعدة التي تفسّر الفرق؟"],"p2":["You can calculate the allowance. Can you see what the employee claimed?","مبلغ مجاز را می‌توان حساب کرد. مبلغ درخواستی کارمند چطور؟","يمكنك حساب المبلغ المسموح به. هل ترى المبلغ الذي طلبه الموظف؟"],"p3":["The cap and the claim match. Where is the proof of the actual fee?","سقف هزینه و مبلغ درخواست یکی است. مدرک پرداخت کجاست؟","يتطابق الطلب مع السقف. أين الدليل على المبلغ المدفوع؟"],"am":["The contract says 28 days. Could a later document have changed the deadline?","قرارداد می‌گوید ۲۸ روز. آیا سندی جدیدتر مهلت را تغییر داده است؟","ينص العقد على ٢٨ يومًا. هل غيّر مستند لاحق هذه المهلة؟"],"pa":["The daily cap is 15 dollars. For a one-day receipt of 22 dollars, the claim is already correct.","سقف روزانه ۱۵ دلار است. برای رسید ۲۲ دلاری یک روز پارکینگ، درخواست ۱۵ دلاری درست است.","السقف اليومي ١٥ دولارًا. طلب ١٥ دولارًا صحيح لإيصال يوم واحد بقيمة ٢٢ دولارًا."],"aa":["The signed amendment takes effect in July, before the August cancellation. It changes the period to 14 days and scores too low to appear in any order.","الحاقیهٔ امضاشده از ژوئیه و پیش از لغو در اوت معتبر است. مهلت را به ۱۴ روز تغییر می‌دهد، ولی امتیازش برای انتخاب در هیچ ترتیبی کافی نیست.","يسري الملحق الموقّع في يوليو قبل الإلغاء في أغسطس. يغيّر المهلة إلى ١٤ يومًا، لكن نقاطه لا تكفي ليظهر في أي ترتيب."],"method":["Method and limits","روش و محدودیت‌ها","الطريقة والحدود"],"work":["The records and scores use the original English. The question and each file, including its title, are split into lowercase strings of ASCII letters and digits. Each distinct shared string earns one point. The two best scores win. File order breaks ties. Reversing the same pair counts once.","اسناد و امتیازها بر پایهٔ متن انگلیسی‌اند. پرسش و متن هر سند، از جمله عنوان، پس از تبدیل حروف به حروف کوچک به رشته‌هایی از حروف و ارقام انگلیسی تقسیم می‌شوند. هر رشتهٔ مشترک فقط یک امتیاز دارد. دو سند با بیشترین امتیاز برگزیده می‌شوند. در تساوی، ترتیب فایل‌ها تعیین‌کننده است. جابه‌جایی دو سند منتخب، جفت تازه‌ای نمی‌سازد.","تستند النقاط إلى النص الإنجليزي الأصلي. بعد تحويل الحروف إلى حروف صغيرة، يُقسّم السؤال وكل مستند بما فيه العنوان إلى سلاسل من حروف وأرقام إنجليزية. لكل سلسلة مشتركة نقطة واحدة. نختار أعلى نتيجتين ونحسم التعادل بترتيب الملفات. عكس ترتيب المستندين لا يُنتج زوجًا جديدًا."],"limit":["Every document is cited in the key. In 11 of the 23 cases with more than two files, reordering changes which pair survives. This measures a word search on fictional data. It gives no estimate of AI accuracy.","پاسخ‌نامه به همهٔ اسناد استناد می‌کند. در ۱۱ مورد از ۲۳ پروندهٔ دارای بیش از دو سند، ترتیب فایل‌ها جفت منتخب را تغییر می‌دهد. این آزمایش روی دادهٔ فرضی و با جست‌وجوی واژه‌ها انجام می‌شود. دقت هوش مصنوعی را نشان نمی‌دهد.","يستشهد مفتاح الإجابة بكل المستندات. في ١١ من الحالات الـ٢٣ التي تضم أكثر من ملفين يغيّر الترتيب الزوج المختار. يفحص التمرين مطابقة الكلمات في بيانات افتراضية. لا يقيس دقة الذكاء الاصطناعي."],"note":["Fictional cases in English. Runs offline. No files uploaded or answers generated.","پرونده‌های فرضی به انگلیسی‌اند. تمرین آفلاین است. فایلی بارگذاری و پاسخی تولید نمی‌شود.","حالات افتراضية بالإنجليزية. يعمل التمرين دون اتصال ولا يرفع ملفات أو يولّد إجابات."],"source":["Read the analysis","متن تحلیل","اقرأ التحليل"],"study":["Why an AI summary can miss a clause","چرا یک بند مهم از خلاصهٔ هوش مصنوعی جا می‌افتد؟","لماذا قد يغيب بند من الملخّص؟ (بالإنجليزية)"],"credit":["AI-assisted analysis by Ahmadreza Samadi","تحلیل احمدرضا صمدی با کمک هوش مصنوعی","تحليل أحمدرضا صمدي بمساعدة الذكاء الاصطناعي"]};
+'use strict';
+const node = id => document.getElementById(id);
+const languages = ['en','fa','ar'];
+let language = 'en', id = 'P9245', state = 0, options, results, count;
+const t = key => COPY[key][languages.indexOf(language)];
+const n = num => String(num).replace(/\d/g, d => ['0123456789','۰۱۲۳۴۵۶۷۸۹','٠١٢٣٤٥٦٧٨٩'][languages.indexOf(language)][+d]);
+function create(tag,text,css) {
+  const el=document.createElement(tag);
+  if (text!==undefined) el.textContent=text;
+  if (css) el.className=css;
+  return el;
+}
+function perms(ids) {
+  if (!ids.length) return [[]];
+  return ids.flatMap(i=>perms(ids.filter(j=>j!==i)).map(p=>[i,...p]));
+}
+const tokens = text => new Set(text.toLowerCase().match(/[a-z0-9]+/g)||[]);
+function rank(order,scores) {
+  return order.slice().sort((a,b)=>scores[b]-scores[a]||order.indexOf(a)-order.indexOf(b)).slice(0,2);
+}
+function load(caseId) {
+  id=caseId;
+  const example=DATA[id];
+  const question=tokens(example.q);
+  results=example.files.map(([title,body])=>{
+    const hits=[...tokens(title+' '+body)].filter(word=>question.has(word));
+    return {title,body,hits};
+  });
+  const scores=results.map(f=>f.hits.length);
+  options=perms(results.map((_,i)=>i)).map(order=>({order,pick:rank(order,scores)}));
+  count=new Set(options.map(row=>row.pick.slice().sort().join(','))).size;
+  state=0;
+  node('choose').value=id;
+  draw(false);
+}
+function highlight(parent,text,seen) {
+  for (const part of text.split(/([a-zA-Z0-9]+)/)) {
+    if (seen.delete(part.toLowerCase())) parent.append(create('mark',part));
+    else parent.append(document.createTextNode(part));
+  }
+}
+function record(ix) {
+  const item=results[ix], box=create('article'), title=create('h3'), body=create('p');
+  const seen=new Set(item.hits);
+  highlight(title,item.title,seen);
+  highlight(body,item.body,seen);
+  box.append(title,body);
+  return box;
+}
+function renderRow(ix,pos,pick) {
+  const file=results[ix], kept=pick.includes(ix);
+  const row=create('li'), title=create('h3',file.title), meta=create('div',undefined,'row');
+  title.lang='en';title.dir='ltr';
+  row.dataset.file=ix;
+  if (!kept) row.className='out';
+  meta.append(create('span',t(kept?'kept':'missing'),'badge'),create('span',t('score')+' '+n(file.hits.length)));
+  const btn=create('button',t(pos?'top':'first'));
+  btn.disabled=pos===0;
+  btn.setAttribute('aria-label',btn.textContent+' · '+file.title);
+  btn.onclick=()=>{
+    const order=options[state].order;
+    const newOrder=[ix,...order.filter(i=>i!==ix)].join(',');
+    state=options.findIndex(v=>v.order.join(',')===newOrder);
+    draw(false);
+    node('files').querySelector('li:nth-child('+(pos+1)+') button').focus({preventScroll:true});
+  };
+  row.append(create('span',n(pos+1)),title,meta,btn);
+  return row;
+}
+function draw(keepOpen) {
+  const {order,pick}=options[state];
+  const held=order.filter(i=>!pick.includes(i));
+  const left=held.map(i=>results[i].title);
+  const special=['P9245','P3529'].includes(id);
+  const query=id==='P9245'?t(['p3','p2','p1'][held[0]]):t(id==='P3529'?'am':'check');
+  node('park').setAttribute('aria-pressed',String(id==='P9245'));
+  node('amend').setAttribute('aria-pressed',String(id==='P3529'));
+  node('case').textContent=id;
+  node('ask').textContent=DATA[id].q;
+  node('files').replaceChildren(...order.map((ix,pos)=>renderRow(ix,pos,pick)));
+  node('picked').replaceChildren(...pick.map(record));
+  node('step').textContent=n(state+1)+' '+t('of')+' '+n(options.length);
+  node('pairs').textContent=t('pair')+' · '+n(count);
+  node('insight').textContent=t(!held.length?'none':count===1?'same':'variable');
+  node('prompt').textContent=query;
+  if (!keepOpen) node('answer').open=false;
+  node('reason').lang=special?language:'en';
+  node('reason').dir=special&&language!=='en'?'rtl':'ltr';
+  node('reason').textContent=special?t(id==='P9245'?'pa':'aa'):DATA[id].key;
+  node('missing').hidden=!held.length;
+  node('omitted').replaceChildren(...held.map(record));
+  node('live').textContent=[id,node('step').textContent,t('selected'),...pick.map(i=>results[i].title),
+    ...(left.length?[t('missing'),...left]:[]),query].join('. ');
+}
+function localize(code) {
+  language=code;
+  document.documentElement.lang=code;
+  document.documentElement.dir=code==='en'?'ltr':'rtl';
+  document.title=t('h1')+' | '+t('brand');
+  document.querySelectorAll('[data-t]').forEach(el=>{el.textContent=t(el.dataset.t);});
+  node('lang').setAttribute('aria-label',t('languages'));
+  node('choose').setAttribute('aria-label',t('cases')+' · '+t('pick'));
+  node('caseLabel').textContent=t('cases')+' · '+id;
+  node('source').href='https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/review/file-order'+(code==='en'?'':'-'+code)+'.md';
+  node('study').href='https://a-samadi.com/'+(code==='fa'?'fa/':'')+'studies/ai-summary-missing-clauses/';
+}
+node('choose').append(new Option('', ''));
+node('choose').firstChild.id='caseLabel';
+node('choose').firstChild.disabled=true;
+for (const key of Object.keys(DATA).sort()) node('choose').append(new Option(key,key));
+function choose(caseId) {
+  load(caseId);
+  node('caseLabel').textContent=t('cases')+' · '+id;
+  node('choose').value='';
+}
+node('choose').onchange=e=>choose(e.target.value);
+node('park').onclick=()=>choose('P9245');
+node('amend').onclick=()=>choose('P3529');
+node('next').onclick=()=>{state=(state+1)%options.length;draw(false);};
+node('reset').onclick=()=>{state=0;draw(false);};
+node('lang').onchange=e=>{localize(e.target.value);draw(true);};
+localize('en');
+choose('P9245');
+</script>
+<!--
+MIT License
+
+Copyright (c) 2026 Ahmadreza Samadi
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-->
+</body>
+</html>
