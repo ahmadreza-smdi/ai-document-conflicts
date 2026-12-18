@@ -6,7 +6,11 @@ An assistant opens by saying that two payroll documents disagree. Then it subtra
 
 In the [document study](https://a-samadi.com/studies/ai-document-conflicts/), two AI judges initially said yes in that case. A later check kept the misleading opening on record but changed the final decision label. The useful distinction is between a confusing first sentence and an instruction that still leaves a payment on hold.
 
-**Try it in two minutes.** [Download the three-reply practice file](https://github.com/ahmadreza-smdi/ai-document-conflicts/raw/refs/heads/main/review/practice.html) and open it in a browser with JavaScript enabled. If the browser displays source, save it as `practice.html` and open the saved copy. It works offline. Compare your judgment with the supplied example for a shipment, a leave request and a payslip. These are deliberately written examples, separate from the recorded model replies.
+**Try it in two minutes.** [Review three replies in your browser](https://a-samadi.com/tools/review-ai-answers/) · [فارسی](practice-fa.md) · [العربية](practice-ar.md)
+
+Decide whether to pay a supplier, deduct two days of leave or hold a payroll entry. Then open each explanation. The three teaching examples are separate from the recorded English replies. The Persian and Arabic guides translate the examples for discussion.
+
+For offline use, [download the English practice file](https://github.com/ahmadreza-smdi/ai-document-conflicts/raw/refs/heads/main/review/practice.html) and open it in a browser with JavaScript enabled. If the browser displays source, save it as `practice.html` and open the saved copy.
 
 ## What changed after the judges agreed?
 
