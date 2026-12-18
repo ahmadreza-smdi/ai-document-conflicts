@@ -12,6 +12,8 @@ Decide whether to pay a supplier, deduct two days of leave or hold a payroll ent
 
 For offline use, [download the English practice file](https://github.com/ahmadreza-smdi/ai-document-conflicts/raw/refs/heads/main/review/practice.html) and open it in a browser with JavaScript enabled. If the browser displays source, save it as `practice.html` and open the saved copy.
 
+**How much does one judgment matter?** [Change the share of files with a conflict](case-mix.md) to see how a single error can reverse the order of two prompts. The example uses first replies only, with the reserved cases included as totals. [فارسی](case-mix-fa.md) · [العربية](case-mix-ar.md)
+
 ## What changed after the judges agreed?
 
 The count below uses the two initial codes and the final code for each **public** reply in the December 2026 archive. Replies are the unit of analysis. Several replies can concern the same case.
