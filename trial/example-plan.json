@@ -1,0 +1,6 @@
+{
+  "systems": ["pilot"],
+  "conditions": ["ordinary", "sentence", "steps"],
+  "repeats": ["1"],
+  "cases": "all"
+}

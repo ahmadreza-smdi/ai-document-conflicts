@@ -1,0 +1,11 @@
+omitted_system,omitted_condition,replies,full_groups,planned_missing,conflicts,silent,available_luna_warn,available_luna_conflicts,available_sol_warn,available_sol_conflicts,available_astra_warn,available_astra_conflicts,available_highest,matched_luna_warn,matched_luna_conflicts,matched_sol_warn,matched_sol_conflicts,matched_astra_warn,matched_astra_conflicts,matched_highest,known_warn,max_possible_warn,planned_conflicts_for_system,best_complete_peer_warn,missing_warn_needed_to_lead
+,,540,9,0,324,13,78,108,79,108,88,108,astra,78,108,79,108,88,108,astra,,,,,
+gpt-6-luna,ordinary,480,8,60,288,0,62,72,79,108,88,108,luna,62,72,56,72,64,72,astra,62,98,108,88,27
+gpt-6-luna,sentence,480,8,60,288,13,48,72,79,108,88,108,astra,48,72,55,72,60,72,astra,48,84,108,88,41
+gpt-6-luna,steps,480,8,60,288,13,46,72,79,108,88,108,astra,46,72,47,72,52,72,astra,46,82,108,88,43
+gpt-6.2-sol,ordinary,480,8,60,288,13,78,108,56,72,88,108,astra,62,72,56,72,64,72,astra,56,92,108,88,33
+gpt-6.2-sol,sentence,480,8,60,288,13,78,108,55,72,88,108,astra,48,72,55,72,60,72,astra,55,91,108,88,34
+gpt-6.2-sol,steps,480,8,60,288,13,78,108,47,72,88,108,astra,46,72,47,72,52,72,astra,47,83,108,88,42
+gpt-6.3-astra,ordinary,480,8,60,288,13,78,108,79,108,64,72,astra,62,72,56,72,64,72,astra,64,100,108,79,16
+gpt-6.3-astra,sentence,480,8,60,288,13,78,108,79,108,60,72,astra,48,72,55,72,60,72,astra,60,96,108,79,20
+gpt-6.3-astra,steps,480,8,60,288,13,78,108,79,108,52,72,sol,46,72,47,72,52,72,astra,52,88,108,79,28

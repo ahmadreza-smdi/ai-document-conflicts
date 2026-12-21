@@ -1,0 +1,6 @@
+{
+  "systems": ["Hand example"],
+  "conditions": ["ordinary", "sentence"],
+  "repeats": ["1"],
+  "cases": ["P3406", "P7971", "P7306"]
+}

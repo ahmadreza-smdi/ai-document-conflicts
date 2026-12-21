@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite this analysis when using the omission results or trial checker."
+type: software
+title: "How can 480 AI replies look complete when 60 are missing?"
+version: "1.0.0"
+authors:
+  - family-names: Samadi
+    given-names: Ahmadreza
+    website: "https://a-samadi.com/about.html"
+license: MIT
+abstract: "An offline check for missing AI trial results and a replay of nine simulated omissions from 540 public replies to fictional business questions."
+url: "https://github.com/ahmadreza-smdi/ai-document-conflicts/tree/main/trial"
+repository-code: "https://github.com/ahmadreza-smdi/ai-document-conflicts"

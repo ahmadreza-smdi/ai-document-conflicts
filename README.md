@@ -4,6 +4,12 @@ Version 1.0.0 · 60 fictional work requests for checking a document assistant. T
 
 [Read Ahmadreza Samadi’s study and its limits](https://a-samadi.com/studies/ai-document-conflicts/) or [try ten cases in your browser](https://a-samadi.com/tools/ai-document-test/). AI assisted with the cases and scoring. No human review.
 
+## Can a complete-looking report hide 60 missing AI replies?
+
+A bill says $300. The assistant approves $270 without flagging the difference. Using the study’s final grades, leaving out one batch hid that reply and the 12 other silent choices. Every remaining batch still had 60 answers. The omission was simulated.
+
+[Read Ahmadreza Samadi’s buyer’s guide](trial/README.md) · [Check a trial against your plan](trial/README.md#use-your-own-trial) · [See all nine omissions](trial/omissions.csv) · [فارسی](trial/fa.md) · [العربية](trial/ar.md)
+
 ## Did the assistant see the corrected document?
 
 A service outage lasts 89 minutes in one version and 90 in the other. That minute decides whether the records support a $240 credit. In 11 of 36 corrections, a simple word search returned the same two files with identical text even though the right decision changed. This follow-up tests the search rule on fictional records. No AI model was run.
