@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this case analysis when reusing the tables, code or dashboard exercise."
+title: "Three AI assistants picked 80%. Should it go on the dashboard?"
+type: software
+version: "1.0.0"
+date-released: 2026-12-21
+authors:
+  - family-names: Samadi
+    given-names: Ahmadreza
+    website: "https://a-samadi.com/about.html"
+license: MIT
+abstract: "A case-level comparison of 324 archived AI replies across 36 fictional document conflicts, with an offline reproduction script and a dashboard exercise."
+url: "https://github.com/ahmadreza-smdi/ai-document-conflicts/tree/main/dashboard"
+repository-code: "https://github.com/ahmadreza-smdi/ai-document-conflicts"

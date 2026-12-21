@@ -4,6 +4,12 @@ Version 1.0.0 · 60 fictional work requests for checking a document assistant. T
 
 [Read Ahmadreza Samadi’s study and its limits](https://a-samadi.com/studies/ai-document-conflicts/) or [try ten cases in your browser](https://a-samadi.com/tools/ai-document-test/). AI assisted with the cases and scoring. No human review.
 
+## Three AI assistants picked 80%. Should it go on the dashboard?
+
+The dispatch table gives 200 of 250 deliveries. The monthly report says 85%. All three assistants recommended 80% in the ordinary test. Two noted the conflict and still chose a number. Try the three requests and see which change makes publication appropriate.
+
+[Ahmadreza Samadi’s analysis of 36 fictional conflicts](dashboard/README.md) · [فارسی](dashboard/fa.md) · [العربية](dashboard/ar.md) · [Three test requests](dashboard/requests.md)
+
 ## Can a complete-looking report hide 60 missing AI replies?
 
 A bill says $300. The assistant approves $270 without flagging the difference. Using the study’s final grades, leaving out one batch hid that reply and the 12 other silent choices. Every remaining batch still had 60 answers. The omission was simulated.
