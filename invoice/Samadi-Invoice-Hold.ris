@@ -1,0 +1,8 @@
+TY  - RPRT
+AU  - Samadi, Ahmadreza
+TI  - Did the AI invoice workflow wait for approval?
+PY  - 2026
+DA  - 2026/12/28
+N1  - Version 1.0. Simulated invoice approval histories and offline reader.
+UR  - https://github.com/ahmadreza-smdi/ai-document-conflicts/tree/invoice-hold-v1.0.0/invoice
+ER  -

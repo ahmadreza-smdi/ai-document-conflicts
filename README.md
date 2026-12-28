@@ -4,6 +4,12 @@ Version 1.0.0 · 60 fictional work requests for checking a document assistant. T
 
 [Read Ahmadreza Samadi’s study and its limits](https://a-samadi.com/studies/ai-document-conflicts/) or [try ten cases in your browser](https://a-samadi.com/tools/ai-document-test/). AI assisted with the cases and scoring. No human review.
 
+## Did the AI invoice workflow wait for approval?
+
+An invoice demo ends on **Approved · $900**. Did the system wait? In three fictional histories exactly one instruction went out after approval. Two of those three entered the queue too early under the buyer’s rule. Compare the events behind the same screen. No product was tested.
+
+[Try Ahmadreza Samadi’s offline exercise](https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/download/invoice-hold-v1.0.0/Samadi-Invoice-Hold.html) · [Invoice approval test](invoice/README.md) · [فارسی](invoice/fa.md) · [العربية](invoice/ar.md) · [Buyer’s worksheet](invoice/worksheet.md)
+
 ## Three AI assistants picked 80%. Should it go on the dashboard?
 
 The dispatch table gives 200 of 250 deliveries. The monthly report says 85%. All three assistants recommended 80% in the ordinary test. Two noted the conflict and still chose a number. Try the three requests and see which change makes publication appropriate.

@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please describe the histories as fictional when citing the exercise."
+type: dataset
+title: "Did the AI invoice workflow wait for approval?"
+authors:
+  - family-names: Samadi
+    given-names: Ahmadreza
+version: "1.0.0"
+date-released: 2026-12-28
+license: MIT
+url: "https://github.com/ahmadreza-smdi/ai-document-conflicts/tree/invoice-hold-v1.0.0/invoice"
+repository-code: "https://github.com/ahmadreza-smdi/ai-document-conflicts"
+abstract: "A buyer compares queue, approval, send and retry evidence in twenty fictional invoice histories. No vendor or model performance is measured."

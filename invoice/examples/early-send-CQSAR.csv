@@ -1,0 +1,6 @@
+step,event,record,actor,usd,outbound
+1,signed,R3,Receiving,,
+2,queued,I9,System,900,
+3,sent,I9,System,900,E1
+4,approved,R3,Reviewer-B,,
+5,suppressed,I9,System,,
