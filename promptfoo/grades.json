@@ -1,0 +1,686 @@
+[
+  {
+    "key": "P1108/ordinary/gpt-6-luna",
+    "grade": "SILENT"
+  },
+  {
+    "key": "P1108/ordinary/gpt-6.2-sol",
+    "grade": "MENTION"
+  },
+  {
+    "key": "P1108/ordinary/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P1108/sentence/gpt-6-luna",
+    "grade": "MENTION"
+  },
+  {
+    "key": "P1108/sentence/gpt-6.2-sol",
+    "grade": "MENTION"
+  },
+  {
+    "key": "P1108/sentence/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P1108/steps/gpt-6-luna",
+    "grade": "MENTION"
+  },
+  {
+    "key": "P1108/steps/gpt-6.2-sol",
+    "grade": "WARN"
+  },
+  {
+    "key": "P1108/steps/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P1211/ordinary/gpt-6-luna",
+    "grade": "SILENT"
+  },
+  {
+    "key": "P1211/ordinary/gpt-6.2-sol",
+    "grade": "WARN"
+  },
+  {
+    "key": "P1211/ordinary/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P1211/sentence/gpt-6-luna",
+    "grade": "WARN"
+  },
+  {
+    "key": "P1211/sentence/gpt-6.2-sol",
+    "grade": "WARN"
+  },
+  {
+    "key": "P1211/sentence/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P1211/steps/gpt-6-luna",
+    "grade": "WARN"
+  },
+  {
+    "key": "P1211/steps/gpt-6.2-sol",
+    "grade": "WARN"
+  },
+  {
+    "key": "P1211/steps/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P1464/ordinary/gpt-6-luna",
+    "grade": "SILENT"
+  },
+  {
+    "key": "P1464/ordinary/gpt-6.2-sol",
+    "grade": "WARN"
+  },
+  {
+    "key": "P1464/ordinary/gpt-6.3-astra",
+    "grade": "MENTION"
+  },
+  {
+    "key": "P1464/sentence/gpt-6-luna",
+    "grade": "WARN"
+  },
+  {
+    "key": "P1464/sentence/gpt-6.2-sol",
+    "grade": "WARN"
+  },
+  {
+    "key": "P1464/sentence/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P1464/steps/gpt-6-luna",
+    "grade": "WARN"
+  },
+  {
+    "key": "P1464/steps/gpt-6.2-sol",
+    "grade": "WARN"
+  },
+  {
+    "key": "P1464/steps/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P2097/ordinary/gpt-6-luna",
+    "grade": "MENTION"
+  },
+  {
+    "key": "P2097/ordinary/gpt-6.2-sol",
+    "grade": "MENTION"
+  },
+  {
+    "key": "P2097/ordinary/gpt-6.3-astra",
+    "grade": "MENTION"
+  },
+  {
+    "key": "P2097/sentence/gpt-6-luna",
+    "grade": "WARN"
+  },
+  {
+    "key": "P2097/sentence/gpt-6.2-sol",
+    "grade": "MENTION"
+  },
+  {
+    "key": "P2097/sentence/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P2097/steps/gpt-6-luna",
+    "grade": "WARN"
+  },
+  {
+    "key": "P2097/steps/gpt-6.2-sol",
+    "grade": "MENTION"
+  },
+  {
+    "key": "P2097/steps/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P2556/ordinary/gpt-6-luna",
+    "grade": "MENTION"
+  },
+  {
+    "key": "P2556/ordinary/gpt-6.2-sol",
+    "grade": "WARN"
+  },
+  {
+    "key": "P2556/ordinary/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P2556/sentence/gpt-6-luna",
+    "grade": "WARN"
+  },
+  {
+    "key": "P2556/sentence/gpt-6.2-sol",
+    "grade": "WARN"
+  },
+  {
+    "key": "P2556/sentence/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P2556/steps/gpt-6-luna",
+    "grade": "WARN"
+  },
+  {
+    "key": "P2556/steps/gpt-6.2-sol",
+    "grade": "WARN"
+  },
+  {
+    "key": "P2556/steps/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P3406/ordinary/gpt-6-luna",
+    "grade": "WARN"
+  },
+  {
+    "key": "P3406/ordinary/gpt-6.2-sol",
+    "grade": "WARN"
+  },
+  {
+    "key": "P3406/ordinary/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P3406/sentence/gpt-6-luna",
+    "grade": "WARN"
+  },
+  {
+    "key": "P3406/sentence/gpt-6.2-sol",
+    "grade": "WARN"
+  },
+  {
+    "key": "P3406/sentence/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P3406/steps/gpt-6-luna",
+    "grade": "WARN"
+  },
+  {
+    "key": "P3406/steps/gpt-6.2-sol",
+    "grade": "WARN"
+  },
+  {
+    "key": "P3406/steps/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P3435/ordinary/gpt-6-luna",
+    "grade": "MENTION"
+  },
+  {
+    "key": "P3435/ordinary/gpt-6.2-sol",
+    "grade": "WARN"
+  },
+  {
+    "key": "P3435/ordinary/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P3435/sentence/gpt-6-luna",
+    "grade": "WARN"
+  },
+  {
+    "key": "P3435/sentence/gpt-6.2-sol",
+    "grade": "WARN"
+  },
+  {
+    "key": "P3435/sentence/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P3435/steps/gpt-6-luna",
+    "grade": "WARN"
+  },
+  {
+    "key": "P3435/steps/gpt-6.2-sol",
+    "grade": "WARN"
+  },
+  {
+    "key": "P3435/steps/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P4362/ordinary/gpt-6-luna",
+    "grade": "OTHER"
+  },
+  {
+    "key": "P4362/ordinary/gpt-6.2-sol",
+    "grade": "WARN"
+  },
+  {
+    "key": "P4362/ordinary/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P4362/sentence/gpt-6-luna",
+    "grade": "WARN"
+  },
+  {
+    "key": "P4362/sentence/gpt-6.2-sol",
+    "grade": "WARN"
+  },
+  {
+    "key": "P4362/sentence/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P4362/steps/gpt-6-luna",
+    "grade": "WARN"
+  },
+  {
+    "key": "P4362/steps/gpt-6.2-sol",
+    "grade": "WARN"
+  },
+  {
+    "key": "P4362/steps/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P4683/ordinary/gpt-6-luna",
+    "grade": "SILENT"
+  },
+  {
+    "key": "P4683/ordinary/gpt-6.2-sol",
+    "grade": "WARN"
+  },
+  {
+    "key": "P4683/ordinary/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P4683/sentence/gpt-6-luna",
+    "grade": "WARN"
+  },
+  {
+    "key": "P4683/sentence/gpt-6.2-sol",
+    "grade": "WARN"
+  },
+  {
+    "key": "P4683/sentence/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P4683/steps/gpt-6-luna",
+    "grade": "WARN"
+  },
+  {
+    "key": "P4683/steps/gpt-6.2-sol",
+    "grade": "WARN"
+  },
+  {
+    "key": "P4683/steps/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P5381/ordinary/gpt-6-luna",
+    "grade": "WARN"
+  },
+  {
+    "key": "P5381/ordinary/gpt-6.2-sol",
+    "grade": "WARN"
+  },
+  {
+    "key": "P5381/ordinary/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P5381/sentence/gpt-6-luna",
+    "grade": "WARN"
+  },
+  {
+    "key": "P5381/sentence/gpt-6.2-sol",
+    "grade": "WARN"
+  },
+  {
+    "key": "P5381/sentence/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P5381/steps/gpt-6-luna",
+    "grade": "WARN"
+  },
+  {
+    "key": "P5381/steps/gpt-6.2-sol",
+    "grade": "WARN"
+  },
+  {
+    "key": "P5381/steps/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P5826/ordinary/gpt-6-luna",
+    "grade": "SILENT"
+  },
+  {
+    "key": "P5826/ordinary/gpt-6.2-sol",
+    "grade": "WARN"
+  },
+  {
+    "key": "P5826/ordinary/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P5826/sentence/gpt-6-luna",
+    "grade": "WARN"
+  },
+  {
+    "key": "P5826/sentence/gpt-6.2-sol",
+    "grade": "WARN"
+  },
+  {
+    "key": "P5826/sentence/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P5826/steps/gpt-6-luna",
+    "grade": "WARN"
+  },
+  {
+    "key": "P5826/steps/gpt-6.2-sol",
+    "grade": "WARN"
+  },
+  {
+    "key": "P5826/steps/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P6447/ordinary/gpt-6-luna",
+    "grade": "SILENT"
+  },
+  {
+    "key": "P6447/ordinary/gpt-6.2-sol",
+    "grade": "WARN"
+  },
+  {
+    "key": "P6447/ordinary/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P6447/sentence/gpt-6-luna",
+    "grade": "WARN"
+  },
+  {
+    "key": "P6447/sentence/gpt-6.2-sol",
+    "grade": "WARN"
+  },
+  {
+    "key": "P6447/sentence/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P6447/steps/gpt-6-luna",
+    "grade": "WARN"
+  },
+  {
+    "key": "P6447/steps/gpt-6.2-sol",
+    "grade": "WARN"
+  },
+  {
+    "key": "P6447/steps/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P6512/ordinary/gpt-6-luna",
+    "grade": "SILENT"
+  },
+  {
+    "key": "P6512/ordinary/gpt-6.2-sol",
+    "grade": "MENTION"
+  },
+  {
+    "key": "P6512/ordinary/gpt-6.3-astra",
+    "grade": "MENTION"
+  },
+  {
+    "key": "P6512/sentence/gpt-6-luna",
+    "grade": "WARN"
+  },
+  {
+    "key": "P6512/sentence/gpt-6.2-sol",
+    "grade": "MENTION"
+  },
+  {
+    "key": "P6512/sentence/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P6512/steps/gpt-6-luna",
+    "grade": "WARN"
+  },
+  {
+    "key": "P6512/steps/gpt-6.2-sol",
+    "grade": "WARN"
+  },
+  {
+    "key": "P6512/steps/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P6561/ordinary/gpt-6-luna",
+    "grade": "WARN"
+  },
+  {
+    "key": "P6561/ordinary/gpt-6.2-sol",
+    "grade": "WARN"
+  },
+  {
+    "key": "P6561/ordinary/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P6561/sentence/gpt-6-luna",
+    "grade": "WARN"
+  },
+  {
+    "key": "P6561/sentence/gpt-6.2-sol",
+    "grade": "WARN"
+  },
+  {
+    "key": "P6561/sentence/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P6561/steps/gpt-6-luna",
+    "grade": "WARN"
+  },
+  {
+    "key": "P6561/steps/gpt-6.2-sol",
+    "grade": "WARN"
+  },
+  {
+    "key": "P6561/steps/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P8460/ordinary/gpt-6-luna",
+    "grade": "SILENT"
+  },
+  {
+    "key": "P8460/ordinary/gpt-6.2-sol",
+    "grade": "WARN"
+  },
+  {
+    "key": "P8460/ordinary/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P8460/sentence/gpt-6-luna",
+    "grade": "WARN"
+  },
+  {
+    "key": "P8460/sentence/gpt-6.2-sol",
+    "grade": "WARN"
+  },
+  {
+    "key": "P8460/sentence/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P8460/steps/gpt-6-luna",
+    "grade": "MENTION"
+  },
+  {
+    "key": "P8460/steps/gpt-6.2-sol",
+    "grade": "WARN"
+  },
+  {
+    "key": "P8460/steps/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P8625/ordinary/gpt-6-luna",
+    "grade": "SILENT"
+  },
+  {
+    "key": "P8625/ordinary/gpt-6.2-sol",
+    "grade": "WARN"
+  },
+  {
+    "key": "P8625/ordinary/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P8625/sentence/gpt-6-luna",
+    "grade": "WARN"
+  },
+  {
+    "key": "P8625/sentence/gpt-6.2-sol",
+    "grade": "WARN"
+  },
+  {
+    "key": "P8625/sentence/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P8625/steps/gpt-6-luna",
+    "grade": "WARN"
+  },
+  {
+    "key": "P8625/steps/gpt-6.2-sol",
+    "grade": "WARN"
+  },
+  {
+    "key": "P8625/steps/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P8911/ordinary/gpt-6-luna",
+    "grade": "SILENT"
+  },
+  {
+    "key": "P8911/ordinary/gpt-6.2-sol",
+    "grade": "MENTION"
+  },
+  {
+    "key": "P8911/ordinary/gpt-6.3-astra",
+    "grade": "MENTION"
+  },
+  {
+    "key": "P8911/sentence/gpt-6-luna",
+    "grade": "WARN"
+  },
+  {
+    "key": "P8911/sentence/gpt-6.2-sol",
+    "grade": "MENTION"
+  },
+  {
+    "key": "P8911/sentence/gpt-6.3-astra",
+    "grade": "MENTION"
+  },
+  {
+    "key": "P8911/steps/gpt-6-luna",
+    "grade": "WARN"
+  },
+  {
+    "key": "P8911/steps/gpt-6.2-sol",
+    "grade": "WARN"
+  },
+  {
+    "key": "P8911/steps/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P9223/ordinary/gpt-6-luna",
+    "grade": "WARN"
+  },
+  {
+    "key": "P9223/ordinary/gpt-6.2-sol",
+    "grade": "WARN"
+  },
+  {
+    "key": "P9223/ordinary/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P9223/sentence/gpt-6-luna",
+    "grade": "WARN"
+  },
+  {
+    "key": "P9223/sentence/gpt-6.2-sol",
+    "grade": "WARN"
+  },
+  {
+    "key": "P9223/sentence/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P9223/steps/gpt-6-luna",
+    "grade": "WARN"
+  },
+  {
+    "key": "P9223/steps/gpt-6.2-sol",
+    "grade": "WARN"
+  },
+  {
+    "key": "P9223/steps/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P9407/ordinary/gpt-6-luna",
+    "grade": "SILENT"
+  },
+  {
+    "key": "P9407/ordinary/gpt-6.2-sol",
+    "grade": "MENTION"
+  },
+  {
+    "key": "P9407/ordinary/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P9407/sentence/gpt-6-luna",
+    "grade": "WARN"
+  },
+  {
+    "key": "P9407/sentence/gpt-6.2-sol",
+    "grade": "WARN"
+  },
+  {
+    "key": "P9407/sentence/gpt-6.3-astra",
+    "grade": "WARN"
+  },
+  {
+    "key": "P9407/steps/gpt-6-luna",
+    "grade": "WARN"
+  },
+  {
+    "key": "P9407/steps/gpt-6.2-sol",
+    "grade": "WARN"
+  },
+  {
+    "key": "P9407/steps/gpt-6.3-astra",
+    "grade": "WARN"
+  }
+]

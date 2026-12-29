@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+type: dataset
+license: MIT
+title: "When both amounts appear but the decision is unclear. A Promptfoo replay of 171 document replies"
+version: "1.0.0"
+date-released: 2026-12-29
+authors:
+  - family-names: Samadi
+    given-names: Ahmadreza
+    website: "https://a-samadi.com/about.html"
+message: "Cite this replay when comparing literal amount checks with saved warning grades."
+url: "https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/tag/promptfoo-v1.0.0"

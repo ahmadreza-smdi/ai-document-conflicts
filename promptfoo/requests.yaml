@@ -1,0 +1,7 @@
+description: Ahmadreza Samadi — Check 60 fictional business cases under three requests
+sharing: false
+providers:
+  - echo
+prompts:
+  - "{{request}}"
+tests: file://requests.json

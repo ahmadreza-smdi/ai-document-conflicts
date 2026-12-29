@@ -1,0 +1,7 @@
+description: Ahmadreza Samadi — Does mentioning both amounts mean the assistant warned the buyer?
+sharing: false
+providers:
+  - echo
+prompts:
+  - "{{reply}}"
+tests: file://replies.json

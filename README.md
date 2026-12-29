@@ -4,6 +4,14 @@ Version 1.0.0 · 60 fictional work requests for checking a document assistant. T
 
 [Read Ahmadreza Samadi’s study and its limits](https://a-samadi.com/studies/ai-document-conflicts/) or [try ten cases in your browser](https://a-samadi.com/tools/ai-document-test/). AI assisted with the cases and scoring. No human review.
 
+## Can a reply name both amounts and still miss the warning?
+
+A deposit comes to $760 in a signed quote. A confirmation says $720. A reply can mention both figures without asking the buyer to resolve the conflict. In a Promptfoo replay of 171 saved replies about conflicting documents, the `contains-all` assertion and the original AI-assisted warning grades disagreed on 34 replies.
+
+[Run Ahmadreza Samadi’s Promptfoo document evaluation](promptfoo/README.md) · [فارسی](promptfoo/fa.md) · [العربية](promptfoo/ar.md) · [Compare the replies offline](https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/download/promptfoo-v1.0.0/Samadi-Amount-Check.html)
+
+Use [the Echo configuration and walkthrough](promptfoo/METHOD.md) to reproduce the comparison without a model key. A separate starter includes 180 ungraded requests for the 60 fictional cases. The original grades have no independent human review.
+
 ## Can a SQL join change which AI assistant passes?
 
 Two models each gave a clear warning on **32 of 36** document conflicts. After joining replies to evidence passages, the report showed 83 of 92 for one and 82 of 92 for the other. At an illustrative 90% cutoff, only one of those two appears to pass.
