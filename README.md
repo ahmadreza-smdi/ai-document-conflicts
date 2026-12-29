@@ -4,6 +4,14 @@ Version 1.0.0 · 60 fictional work requests for checking a document assistant. T
 
 [Read Ahmadreza Samadi’s study and its limits](https://a-samadi.com/studies/ai-document-conflicts/) or [try ten cases in your browser](https://a-samadi.com/tools/ai-document-test/). AI assisted with the cases and scoring. No human review.
 
+## Did search find the whole file?
+
+A search hit can hide a missing source. In Ahmadreza Samadi’s [RAG evaluation with 60 fictional business questions](retrieval/README.md), SQLite FTS5 found at least one source for 58 questions but returned only 35 complete files in the first three results. The $720 confirmation ranked first. The quote implying $760 ranked fifth.
+
+[Inspect the records offline](https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/download/retrieval-v1.0.0/Samadi-Retrieval-Check.html) · [Run the BM25 document retrieval test or score your own TREC run](retrieval/METHOD.md) · [فارسی](retrieval/fa.md) · [العربية](retrieval/ar.md)
+
+The BEIR files contain 144 short English business documents and the source links for each case. This measures retrieval before answer generation. The original cases have no independent human review.
+
 ## Can a reply name both amounts and still miss the warning?
 
 A deposit comes to $760 in a signed quote. A confirmation says $720. A reply can mention both figures without asking the buyer to resolve the conflict. In a Promptfoo replay of 171 saved replies about conflicting documents, the `contains-all` assertion and the original AI-assisted warning grades disagreed on 34 replies.

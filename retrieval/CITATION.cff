@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+type: dataset
+license: MIT
+title: "When a retrieval hit leaves the file incomplete. A BM25 test of 60 fictional business questions"
+version: "1.0.0"
+date-released: 2026-12-29
+authors:
+  - family-names: Samadi
+    given-names: Ahmadreza
+    website: "https://a-samadi.com/about.html"
+message: "Cite this dataset and comparison when using the retrieval test or its results."
+url: "https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/tag/retrieval-v1.0.0"
