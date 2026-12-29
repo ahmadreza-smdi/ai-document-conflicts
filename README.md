@@ -12,6 +12,12 @@ A search hit can hide a missing source. In Ahmadreza Samadi’s [RAG evaluation 
 
 The BEIR files contain 144 short English business documents and the source links for each case. This measures retrieval before answer generation. The original cases have no independent human review.
 
+## Did a better retrieval score hide a lost document?
+
+A signed quote for six decals dropped from second to third place. At two results per question, BM25 completed four files that TF-IDF missed but lost that quote. At three, it gained three files and lost none. [Compare the two rankings on the same 60 questions](regression/README.md) or [inspect each record offline](https://github.com/ahmadreza-smdi/ai-document-conflicts/releases/download/retrieval-regression-v1.0.0/Samadi-Retrieval-Regression.html).
+
+[Run a Python retrieval regression test on your own TREC files](regression/METHOD.md) · [Read the notebook](regression/Compare-retrievers.ipynb) · [فارسی](regression/README.fa.md) · [العربية](regression/README.ar.md)
+
 ## Can a reply name both amounts and still miss the warning?
 
 A deposit comes to $760 in a signed quote. A confirmation says $720. A reply can mention both figures without asking the buyer to resolve the conflict. In a Promptfoo replay of 171 saved replies about conflicting documents, the `contains-all` assertion and the original AI-assisted warning grades disagreed on 34 replies.
