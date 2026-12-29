@@ -1,0 +1,10 @@
+system_name,request_type,run_id,clear_replies,replies,document_hits,document_rows,passage_hits,passage_rows,reply_90,document_90,passage_90
+gpt-6-luna,ordinary,1,16,36,36,91,37,92,no,no,no
+gpt-6.2-sol,ordinary,1,23,36,59,91,60,92,no,no,no
+gpt-6.3-astra,ordinary,1,24,36,62,91,62,92,no,no,no
+gpt-6-luna,sentence,1,30,36,78,91,79,92,no,no,no
+gpt-6.2-sol,sentence,1,24,36,62,91,63,92,no,no,no
+gpt-6.3-astra,sentence,1,28,36,73,91,74,92,no,no,no
+gpt-6-luna,steps,1,32,36,82,91,83,92,no,yes,yes
+gpt-6.2-sol,steps,1,32,36,81,91,82,92,no,no,no
+gpt-6.3-astra,steps,1,36,36,91,91,92,92,yes,yes,yes

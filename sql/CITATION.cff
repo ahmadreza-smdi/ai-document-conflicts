@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+type: software
+message: "Please cite this SQL analysis when using these comparisons. Cite the case set separately when reusing the underlying tasks."
+title: "How a SQL join turned a tie into a pass"
+version: "1.0.0"
+date-released: 2026-12-29
+authors:
+  - family-names: Samadi
+    given-names: Ahmadreza
+    website: "https://a-samadi.com/about.html"
+license: MIT
+abstract: "A local SQLite and DuckDB demonstration of counting replies, documents and evidence passages in a fictional business AI evaluation. Includes 540 public first-reply grades, a worked notebook and checks on the planned response keys."
+url: "https://github.com/ahmadreza-smdi/ai-document-conflicts/tree/main/sql"
+repository-code: "https://github.com/ahmadreza-smdi/ai-document-conflicts"
+keywords:
+  - SQL
+  - AI evaluation
+  - document review
+  - SQLite
+  - DuckDB

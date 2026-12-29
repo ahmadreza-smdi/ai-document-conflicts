@@ -4,6 +4,14 @@ Version 1.0.0 · 60 fictional work requests for checking a document assistant. T
 
 [Read Ahmadreza Samadi’s study and its limits](https://a-samadi.com/studies/ai-document-conflicts/) or [try ten cases in your browser](https://a-samadi.com/tools/ai-document-test/). AI assisted with the cases and scoring. No human review.
 
+## Can a SQL join change which AI assistant passes?
+
+Two models each gave a clear warning on **32 of 36** document conflicts. After joining replies to evidence passages, the report showed 83 of 92 for one and 82 of 92 for the other. At an illustrative 90% cutoff, only one of those two appears to pass.
+
+[Ahmadreza Samadi’s SQL check for double counting in LLM evaluation](sql/README.md) · [فارسی](sql/fa.md) · [العربية](sql/ar.md) · [Open the notebook](sql/double-counting.ipynb)
+
+Run the example in SQLite or DuckDB, inspect the [nine comparisons](sql/score.csv) or [download the offline kit](https://raw.githubusercontent.com/ahmadreza-smdi/ai-document-conflicts/main/sql/Samadi-SQL-Check-1.0.zip). The comparison reuses AI grades on fictional English cases. The cutoff was chosen afterward. [Inspect the original replies and the effect of excluding entire cases](https://a-samadi.com/tools/ai-document-sample/).
+
 ## Did the AI invoice workflow wait for approval?
 
 An invoice demo ends on **Approved · $900**. Did the system wait? In three fictional histories exactly one instruction went out after approval. Two of those three entered the queue too early under the buyer’s rule. Compare the events behind the same screen. No product was tested.
