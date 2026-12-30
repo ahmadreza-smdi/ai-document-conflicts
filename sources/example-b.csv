@@ -1,0 +1,4 @@
+study,case_id,system,request,run,grade
+shop-one,102,model-one,ordinary,1,SILENT
+shop-one,103,model-one,ordinary,1,WARN
+shop-one,103,model-one,ordinary,2,WARN

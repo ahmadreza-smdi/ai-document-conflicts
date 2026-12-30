@@ -4,6 +4,14 @@ Version 1.0.0 · 60 fictional work requests for checking a document assistant. T
 
 [Read Ahmadreza Samadi’s study and its limits](https://a-samadi.com/studies/ai-document-conflicts/) or [try ten cases in your browser](https://a-samadi.com/tools/ai-document-test/). AI assisted with the cases and scoring. No human review.
 
+## Are four AI evaluation reports four independent tests?
+
+**[Check for double counting across reports](sources/README.md)** · [فارسی](sources/fa.md) · [العربية](sources/ar.md)
+
+I traced 1,575 entries in four reports here to 540 first replies. One booking reply appears in all four. Pooling the conflict entries would raise the clear warning share from 75.62% to 76.38% without a new response. [Trace one reply](sources/replies.csv) or [compare your CSV files offline](sources/overlap.py).
+
+[Find the source for each result](sources/references.csv) · [BibTeX](sources/references.bib) · [RIS](sources/references.ris)
+
 ## Did search find the whole file?
 
 A search hit can hide a missing source. In Ahmadreza Samadi’s [RAG evaluation with 60 fictional business questions](retrieval/README.md), SQLite FTS5 found at least one source for 58 questions but returned only 35 complete files in the first three results. The $720 confirmation ranked first. The quote implying $760 ranked fifth.

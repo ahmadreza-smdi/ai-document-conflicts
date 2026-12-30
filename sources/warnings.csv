@@ -1,0 +1,5 @@
+group,warnings,denominator,percent
+one_per_key,245,324,75.62
+all_report_entries,873,1143,76.38
+in_amount_check,138,171,80.70
+outside_amount_check,107,153,69.93

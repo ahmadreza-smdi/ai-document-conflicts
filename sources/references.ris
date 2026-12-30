@@ -1,0 +1,109 @@
+TY  - DATA
+ID  - Samadi2026DocumentCases
+AU  - Samadi, Ahmadreza
+TI  - Does your AI speak up? Business document test set
+PY  - 2026
+ET  - 1.0.0
+PB  - GitHub
+UR  - https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/f138bf46f5afaa6851cc51152dfef4f4f1bb1686/DATASET.md
+N1  - Version 1.0.0. Source revision f138bf46f5afaa6851cc51152dfef4f4f1bb1686.
+ER  -
+
+TY  - COMP
+ID  - Samadi2026DocumentTrial
+AU  - Samadi, Ahmadreza
+TI  - How can 480 AI replies look complete when 60 are missing?
+PY  - 2026
+ET  - 1.0.0
+PB  - GitHub
+UR  - https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/f138bf46f5afaa6851cc51152dfef4f4f1bb1686/trial/README.md
+N1  - Version 1.0.0. Source revision f138bf46f5afaa6851cc51152dfef4f4f1bb1686.
+ER  -
+
+TY  - COMP
+ID  - Samadi2026DocumentSql
+AU  - Samadi, Ahmadreza
+TI  - How a SQL join turned a tie into a pass
+PY  - 2026
+ET  - 1.0.0
+PB  - GitHub
+UR  - https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/f138bf46f5afaa6851cc51152dfef4f4f1bb1686/sql/README.md
+N1  - Version 1.0.0. Source revision f138bf46f5afaa6851cc51152dfef4f4f1bb1686.
+ER  -
+
+TY  - COMP
+ID  - Samadi2026DocumentDashboard
+AU  - Samadi, Ahmadreza
+TI  - Three AI assistants picked 80%. Should it go on the dashboard?
+PY  - 2026
+ET  - 1.0.0
+PB  - GitHub
+UR  - https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/f138bf46f5afaa6851cc51152dfef4f4f1bb1686/dashboard/README.md
+N1  - Version 1.0.0. Source revision f138bf46f5afaa6851cc51152dfef4f4f1bb1686.
+ER  -
+
+TY  - DATA
+ID  - Samadi2026DocumentPromptfoo
+AU  - Samadi, Ahmadreza
+TI  - When both amounts appear but the decision is unclear. A Promptfoo replay of 171 document replies
+PY  - 2026
+ET  - 1.0.0
+PB  - GitHub
+UR  - https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/f138bf46f5afaa6851cc51152dfef4f4f1bb1686/promptfoo/README.md
+N1  - Version 1.0.0. Source revision f138bf46f5afaa6851cc51152dfef4f4f1bb1686.
+ER  -
+
+TY  - DATA
+ID  - Samadi2026DocumentRetrieval
+AU  - Samadi, Ahmadreza
+TI  - When a retrieval hit leaves the file incomplete. A BM25 test of 60 fictional business questions
+PY  - 2026
+ET  - 1.0.0
+PB  - GitHub
+UR  - https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/f138bf46f5afaa6851cc51152dfef4f4f1bb1686/retrieval/README.md
+N1  - Version 1.0.0. Source revision f138bf46f5afaa6851cc51152dfef4f4f1bb1686.
+ER  -
+
+TY  - DATA
+ID  - Samadi2026DocumentRegression
+AU  - Samadi, Ahmadreza
+TI  - When a retrieval score improves, which documents disappear? Comparing TF-IDF and BM25 on 60 fictional questions
+PY  - 2026
+ET  - 1.0.0
+PB  - GitHub
+UR  - https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/f138bf46f5afaa6851cc51152dfef4f4f1bb1686/regression/README.md
+N1  - Version 1.0.0. Source revision f138bf46f5afaa6851cc51152dfef4f4f1bb1686.
+ER  -
+
+TY  - DATA
+ID  - Samadi2026DocumentChanges
+AU  - Samadi, Ahmadreza
+TI  - How do you test whether an AI assistant saw a corrected document?
+PY  - 2026
+ET  - 1.0.0
+PB  - GitHub
+UR  - https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/f138bf46f5afaa6851cc51152dfef4f4f1bb1686/changes/README.md
+N1  - Version 1.0.0. Source revision f138bf46f5afaa6851cc51152dfef4f4f1bb1686.
+ER  -
+
+TY  - DATA
+ID  - Samadi2026DocumentInvoice
+AU  - Samadi, Ahmadreza
+TI  - Did the AI invoice workflow wait for approval?
+PY  - 2026
+ET  - 1.0.0
+PB  - GitHub
+UR  - https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/f138bf46f5afaa6851cc51152dfef4f4f1bb1686/invoice/README.md
+N1  - Version 1.0.0. Source revision f138bf46f5afaa6851cc51152dfef4f4f1bb1686.
+ER  -
+
+TY  - COMP
+ID  - Samadi2026DocumentSources
+AU  - Samadi, Ahmadreza
+TI  - How many distinct AI replies are behind four evaluation reports?
+PY  - 2026
+ET  - 1.0.0
+PB  - GitHub
+UR  - https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/sources/README.md
+N1  - Version 1.0.0. Based on source revision f138bf46f5afaa6851cc51152dfef4f4f1bb1686.
+ER  -

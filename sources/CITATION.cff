@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Cite this analysis for the overlap counts. Use the individual source records for the original experiments."
+type: software
+title: "How many distinct AI replies are behind four evaluation reports?"
+version: "1.0.0"
+date-released: 2026-12-30
+authors:
+  - family-names: Samadi
+    given-names: Ahmadreza
+    website: "https://a-samadi.com/about.html"
+license: MIT
+repository-code: "https://github.com/ahmadreza-smdi/ai-document-conflicts"
+url: "https://github.com/ahmadreza-smdi/ai-document-conflicts/blob/main/sources/README.md"
+abstract: "A retrospective comparison of four overlapping reports on 540 first replies to fictional business document requests. Includes a local CSV checker and a source guide."
+keywords:
+  - AI evaluation
+  - evidence synthesis
+  - duplicate records
+  - business documents
